@@ -1,179 +1,155 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>제주 쇠소깍 지질·인문 탐방 가이드</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap');
-        body { font-family: 'Noto Sans KR', sans-serif; background-color: #f8fafc; }
-        .serif-title { font-family: 'Playfair Display', serif; }
-        .content-transition { transition: max-height 0.6s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.4s ease; overflow: hidden; max-height: 0; opacity: 0; }
-        .content-transition.active { max-height: 4000px; opacity: 1; padding: 2.5rem 0; }
-        .rotate-icon { transition: transform 0.4s ease; }
-        .rotate-icon.active { transform: rotate(180deg); }
-        .highlight { @apply font-bold text-teal-600; }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>쇠소깍 — 효돈천이 바다와 만나는 깊은 못, 소가 누운 웅덩이의 끝 | Tony's SkyView</title>
+<meta name="description" content="서귀포시 하효동에서 효돈천이 바다와 만나는 하구에 깊은 못과 용암 기암괴석, 송림이 어우러진 명승지. 이름은 &#x27;소가 누운 웅덩이의 끝&#x27;이라는 뜻입니다.">
+<meta property="og:title" content="쇠소깍 | Tony's SkyView">
+<meta property="og:description" content="담수와 해수가 만나 깊은 못을 이루는 서귀포 하효동의 국가지정 명승">
+<!-- og:image: 썸네일 주소가 정해지면 넣음 [확인 필요] -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"TouristAttraction","name":"쇠소깍",
+ "alternateName":"Soesokkak",
+ "description":"서귀포시 하효동 효돈천 하구의 하천 지형으로 국가지정 명승",
+ "geo":{"@type":"GeoCoordinates","latitude":33.25224,"longitude":126.62404},
+ "address":"제주특별자치도 서귀포시 쇠소깍로 128 (하효동)"}
+</script>
+<!-- 운영 시 아래 <style>은 공용 places/place.css 로 옮김 (소정방폭포 페이지와 같은 스타일) -->
+<style>
+:root{--bg:#0f1115;--card:#181b22;--line:#2a2f3a;--tx:#e8e8ea;--mut:#9aa0ab;--acc:#e50914;
+ --fact:#2f6fde;--legend:#9b4dde;--view:#2a9d6f;--guess:#c98a1b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);
+ font:16px/1.65 "Noto Sans KR",system-ui,sans-serif}
+main{max-width:820px;margin:auto;padding:16px}
+h1{font-size:1.7rem;margin:.2em 0}h1 small{font-size:.9rem;color:var(--mut);font-weight:400}
+.sub{color:var(--mut);margin:0 0 .6em}
+.badge{display:inline-block;font-size:.75rem;padding:2px 8px;border-radius:99px;background:var(--acc);margin-right:4px}
+.glance{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;background:var(--card);
+ border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:12px 0}
+.glance dt{color:var(--mut);font-size:.85rem}.glance dd{margin:0}
+nav.jump{display:flex;gap:6px;overflow-x:auto;padding:4px 0 10px}
+nav.jump a{flex:none;font-size:.85rem;padding:4px 10px;border:1px solid var(--line);border-radius:99px;color:var(--tx);text-decoration:none}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;margin:8px 0;padding:0 14px}
+summary{cursor:pointer;font-weight:700;padding:12px 0}
+details[open] summary{border-bottom:1px solid var(--line);margin-bottom:8px}
+.tag{font-size:.7rem;font-weight:700;padding:1px 6px;border-radius:4px;margin-right:6px;color:#fff;vertical-align:1px}
+.fact{background:var(--fact)}.legend{background:var(--legend)}.view{background:var(--view)}.guess{background:var(--guess)}
+table{width:100%;border-collapse:collapse;font-size:.9rem}
+td,th{border-bottom:1px solid var(--line);padding:6px;text-align:left}
+a{color:#6ea8ff}
+footer{color:var(--mut);font-size:.8rem;margin:20px 0}
+.feat{border-left:3px solid var(--acc);padding:2px 0 2px 12px;margin:14px 0}
+.feat h3{margin:.2em 0;font-size:1.05rem}.feat .def{color:var(--mut);font-size:.9rem;margin:.2em 0}
+.feat p{margin:.3em 0}.src{color:var(--mut);font-size:.85rem}
+.mine{margin:16px 0;padding:14px;border-radius:10px;background:#1d1a14;border:1px solid #3a3222}
+.mine h2{font-size:1.1rem;margin:0 0 .4em}
+</style>
 </head>
-<body class="text-slate-900 leading-relaxed">
+<body>
+<main>
 
-    <!-- Hero Section -->
-    <header class="relative bg-teal-950 text-white py-24 px-6 overflow-hidden">
-        <div class="absolute inset-0 opacity-40 bg-[url('https://images.unsplash.com/photo-1590523277543-a94d2e4eb00b?auto=format&fit=crop&q=80&w=2070')] bg-cover bg-center"></div>
-        <div class="relative z-10 max-w-5xl mx-auto text-center">
-            <h1 class="serif-title text-4xl md:text-6xl font-bold mb-6 italic">"Where the Stream Meets the Sea"</h1>
-            <p class="text-xl md:text-2xl text-teal-100 font-light mb-8 italic">쇠소깍: 효돈천의 끝에서 만나는 깊은 소(池)의 서사</p>
-            <div class="flex justify-center gap-4">
-                <span class="bg-teal-600 px-4 py-1 rounded-full text-[10px] font-bold uppercase tracking-tighter">UNESCO Biosphere Reserve</span>
-                <span class="bg-blue-600 px-4 py-1 rounded-full text-[10px] font-bold uppercase tracking-tighter">Scenic Site No. 78</span>
-            </div>
-        </div>
-    </header>
+<!-- 0. 머리 -->
+<header>
+  <h1>쇠소깍 <small>Soesokkak</small></h1>
+  <p class="sub">한라산에서 내려온 효돈천 물과 바닷물이 만나 깊은 못을 이룬 하구, 국가지정 명승</p>
+  <span class="badge">국가지정 명승</span>
+</header>
 
-    <main class="max-w-4xl mx-auto my-12 px-4">
-        
-        <!-- Intro Card -->
-        <section class="mb-10 bg-white p-8 rounded-3xl shadow-lg border border-slate-100">
-            <h2 class="text-2xl font-bold mb-4 flex items-center">
-                <span class="w-8 h-8 bg-teal-500 text-white rounded-lg flex items-center justify-center mr-3 text-sm">⚓</span>
-                쇠소깍(Soesokkak): 소가 누워있는 하구
-            </h2>
-            <p class="text-slate-600 mb-0">
-                제주특별자치도 서귀포시 하효동에 위치한 쇠소깍은 제주 현무암 지하수가 솟아오르는 효돈천 끝자락의 <span class="highlight italic">Estuary</span>입니다. 담수와 해수가 만나 형성된 깊은 웅덩이는 기암괴석과 울창한 송림으로 둘러싸여 천혜의 비경을 선사합니다.
-            </p>
-        </section>
+<!-- 1. 한눈에 보기 -->
+<dl class="glance">
+  <dt>위치</dt><dd>서귀포시 하효동 · 효돈천 하구</dd>
+  <dt>주소</dt><dd>서귀포시 쇠소깍로 128 (하효동)</dd>
+  <dt>좌표</dt><dd>33.25224, 126.62404 · <a href="https://skyview.pythonanywhere.com/maps/" target="_blank">SkyView 지도</a></dd>
+  <dt>유형</dt><dd>하천 하구 · 기수역(민물과 바닷물이 만나는 곳)</dd>
+  <dt>지형</dt><dd>깊은 못 · 용암 기암괴석 · 하식 지형 (한국민족문화대백과사전)</dd>
+  <dt>지정</dt><dd>국가지정 명승 (2011년 6월 30일, 국가유산청)</dd>
+  <dt>체험</dt><dd>테우(제주 전통 뗏목)·카약 등 · 요금과 시간은 현장 확인</dd>
+  <dt>관람</dt><dd>무료 입장 · 주차 무료 (한국관광공사)</dd>
+</dl>
 
-        <!-- Accordion List -->
-        <div class="space-y-6">
-            
-            <!-- 1. 지질학적 특성 -->
-            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
-                <button onclick="toggleSection(1)" class="w-full flex justify-between items-center p-8 hover:bg-slate-50 transition-all text-left">
-                    <div>
-                        <span class="text-teal-600 text-[10px] font-bold tracking-widest uppercase block mb-1">Geological Formation</span>
-                        <span class="text-2xl font-bold">1. 지질: 용암류와 하천의 협주곡</span>
-                    </div>
-                    <svg id="icon-1" class="rotate-icon w-8 h-8 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-                </button>
-                <div id="content-1" class="content-transition px-8 border-t border-slate-50">
-                    <div class="space-y-6">
-                        <section>
-                            <h4 class="font-bold text-slate-900 mb-2 border-l-4 border-orange-500 pl-3">조면암질 현무암과 하식 작용</h4>
-                            <p class="text-sm text-slate-600">쇠소깍 주변은 하천의 하구 부분으로, 약 70만 년 전 형성된 조면암질 현무암층이 하천의 <span class="highlight">Fluvial Erosion</span>(하식 작용)에 의해 깎여나가며 형성되었습니다. 양벽의 수직 절벽은 용암이 냉각될 때 형성된 층리와 하천 침식의 흔적을 동시에 보여줍니다.</p>
-                        </section>
-                        <section>
-                            <h4 class="font-bold text-slate-900 mb-2 border-l-4 border-blue-500 pl-3">용천수(Spring Water)와 염분 약층</h4>
-                            <p class="text-sm text-slate-600">한라산에서 내려온 지하수가 바닥에서 솟아오르는 <span class="highlight">Submarine Groundwater Discharge</span> 지점입니다. 밀물 때는 바닷물이 밀려들어 담수와 층을 이루는 <span class="highlight">Halocline</span>(염분 약층) 현상이 나타나며, 이로 인해 물빛이 에메랄드와 감청색 사이의 신비로운 색채를 띠게 됩니다.</p>
-                        </section>
-                    </div>
-                </div>
-            </div>
+<nav class="jump">
+  <a href="#s2">가는 길</a><a href="#s3">이름</a><a href="#s4">지질</a><a href="#s5">전설</a><a href="#s6">역사</a><a href="#s7">문화</a><a href="#s10">영상</a><a href="#s11">주변</a>
+</nav>
 
-            <!-- 2. 어원과 전설 -->
-            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
-                <button onclick="toggleSection(2)" class="w-full flex justify-between items-center p-8 hover:bg-slate-50 transition-all text-left">
-                    <div>
-                        <span class="text-teal-600 text-[10px] font-bold tracking-widest uppercase block mb-1">Etymology & Legend</span>
-                        <span class="text-2xl font-bold">2. 인문: 소(牛)와 사랑의 전설</span>
-                    </div>
-                    <svg id="icon-2" class="rotate-icon w-8 h-8 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-                </button>
-                <div id="content-2" class="content-transition px-8 border-t border-slate-50">
-                    <div class="space-y-6">
-                        <section>
-                            <h4 class="font-bold text-slate-900 mb-2 border-l-4 border-emerald-500 pl-3">어원 해석 (Sino-Korean Analysis)</h4>
-                            <ul class="text-sm text-slate-600 space-y-2">
-                                <li><strong>쇠(牛):</strong> 소를 뜻하는 제주 방언</li>
-                                <li><strong>소(池):</strong> 연못, 웅덩이를 뜻하는 한자</li>
-                                <li><strong>깍(末):</strong> 하천이나 길의 끝을 뜻하는 제주 방언</li>
-                                <li>즉, <span class="highlight">'소가 누워있는 모습의 연못 끝'</span>이라는 지형적 형상을 담고 있습니다.</li>
-                            </ul>
-                        </section>
-                        <section>
-                            <h4 class="font-bold text-slate-900 mb-2 border-l-4 border-indigo-500 pl-3">용지기 전설</h4>
-                            <p class="text-sm text-slate-600">옛날 가뭄이 들면 이곳에서 기우제를 지냈는데, 쇠소깍 깊은 곳에는 용이 살고 있어 돌을 던지면 용이 노하여 비를 내린다는 설화가 있습니다. 또한 하효마을의 한 처녀와 머슴의 이룰 수 없는 사랑 이야기가 깃든 장소이기도 하여 서정적인 분위기를 더합니다.</p>
-                        </section>
-                    </div>
-                </div>
-            </div>
+<details id="s2"><summary>2. 위치와 가는 길</summary>
+  <ul>
+    <li>지도: <a href="https://map.kakao.com/link/map/쇠소깍,33.25224,126.62404" target="_blank">카카오맵</a> ·
+        <a href="https://map.naver.com/p/search/쇠소깍" target="_blank">네이버지도</a></li>
+    <li>위치: 12번 일주도로를 따라 남원 방향으로 가다 효래교를 건너기 전에 우회전하면 됩니다. 효래교는 예전 서귀포시와 남제주군의 경계였다고 소개됩니다.</li>
+    <li>걷는 길: 입구 전망대에서 아래로 내려서면 테우 승선장이 있고, 해안 쪽 검은 모래 해변으로 이어집니다.</li>
+    <li>주소: 자료마다 쇠소깍로 128과 104 등 번지가 다르게 적혀 있습니다. 내비게이션에는 '쇠소깍'으로 검색하는 편이 안전합니다. <span class="tag guess">추정</span></li>
+    <li>문의: 064-732-1562 (한국관광공사 대한민국 구석구석 안내)</li>
+  </ul>
+</details>
+<details id="s3"><summary>3. 이름의 유래</summary>
+  <p>한국민족문화대백과사전에 따르면 이곳은 원래 소가 누워 있는 모양이라 해서 '쇠둔'이라 불렸습니다. 효돈천의 담수와 바닷물이 만나 깊은 웅덩이를 이루고 있어 '쇠소깍'이라는 이름이 붙었습니다.</p>
+  <p>'쇠'는 소(牛), '소'는 웅덩이(못), '깍'은 끝이라는 뜻의 제주어입니다. 서귀포시 설명은 '한라산을 베개 삼아 소가 누운 끝자락'이라고 풀이합니다. 이 밖에 효돈의 옛 지명 '쇠둔(우둔, 牛屯)'에서 왔다는 설명도 있어, 유래는 여러 설이 전합니다.</p>
+</details>
+<details id="s4"><summary>4. 지질과 지형</summary>
+  <p>쇠소깍은 한라산에서 서귀포시 하효동으로 흐르는 효돈천의 담수와 바닷물이 만나는 기수역에 있는 하천 지형입니다. 깊은 수심의 못, 용암으로 이루어진 기암괴석, 울창한 송림이 절경을 이루고, 폭포 위쪽 상류는 하천의 침식 작용으로 만들어진 지형이 아름답다고 소개됩니다.</p>
+  <p>양쪽 기슭에는 사자바위, 기원바위, 부엉이바위, 코끼리바위, 큰바위얼굴, 사랑바위, 장군바위, 독수리바위 같은 기암이 서 있고, 이는 단단한 정도가 달라 깎이는 속도가 다른 차별 침식으로 만들어졌다고 합니다.</p>
+  <p>효돈천은 물이 늘 흐르지는 않는 건천(乾川)이라, 평소에는 물이 말라 있는 구간이 많다는 기사도 있습니다. 바다 쪽 해변의 모래는 검은색입니다.</p>
+  <div class="feat">
+    <h3>기수역(Estuary)</h3>
+    <p class="def">강물과 바닷물이 섞이는 하구 구역입니다.</p>
+    <p><b>이곳에서는</b> 효돈천의 담수와 바닷물이 만나 깊은 못을 만듭니다(한국민족문화대백과사전).</p>
+    <p><b>영상에서</b> 「쇠소깍, 바위에 새겨진 고요함」에서 햇살이 비치는 잔잔한 물길을 볼 수 있습니다.</p>
+    <p><b>형성 원리</b> 하천이 바다에 닿는 곳에서 물이 느려지고 바닷물과 섞여 깊은 못이 생깁니다.</p>
+  </div>
+  <div class="feat">
+    <h3>차별 침식(Differential Erosion)</h3>
+    <p class="def">단단한 정도가 다른 바위가 서로 다른 속도로 깎이는 현상입니다.</p>
+    <p><b>이곳에서는</b> 양쪽 기슭의 기암이 사자·부엉이·코끼리 같은 이름을 얻을 만큼 다양한 모양입니다.</p>
+    <p><b>영상에서</b> 「계곡의 심장, 그 속살을 마주하다」에서 바위 하나하나를 가까이 볼 수 있습니다.</p>
+    <p><b>형성 원리</b> 무른 부분이 먼저 깎이고 단단한 부분이 남아 바위 모양이 만들어집니다.</p>
+  </div>
+</details>
+<details id="s5"><summary>5. 신화와 전설</summary>
+  <p><span class="tag legend">전설</span>부잣집 외동딸이 머슴과 사랑에 빠졌으나 이루지 못할 사랑을 비관한 총각이 쇠소깍 상류의 남내소에 몸을 던졌다는 이야기가 전합니다. 한 여행 기사가 소개한 이야기이며, 전승 지역 자료로 확인하지 못했습니다. <span class="tag guess">추정</span></p>
+</details>
+<details id="s6"><summary>6. 역사 · 서귀포칠십리의 비경</summary>
+  <p>쇠소깍은 서귀포칠십리의 숨은 비경 가운데 하나로 소개되며, 2011년 6월 30일 국가유산청이 명승으로 지정했습니다.</p>
+</details>
+<details id="s7"><summary>7. 문화와 생활 · 테우와 효돈</summary>
+  <p>테우는 제주 말로 뗏목을 뜻하며, 이곳에서는 전통 조각배 테우와 카약, 수상자전거 체험이 소개됩니다. 효돈동은 한라산 남쪽 앞자락에 있어 감귤 주산지로 유명합니다.</p>
+  <p>효돈동의 쇠소깍축제는 2024년 9월 7~8일에 20회째로 열렸습니다. 테우 모형 만들기, 소망등 달기, 테우·카약 체험 행사가 소개됩니다.</p>
+</details>
+<details id="s8"><summary>8. 생태</summary>
+  <p>이곳을 다룬 생태 조사 자료는 이번에 찾지 못했습니다. 협곡 주위가 짙은 녹음으로 가득하고 아래의 옥빛 물이 어우러진다는 방문 기사가 있습니다.</p>
+</details>
+<details id="s9"><summary>9. 지정·보호 현황</summary>
+  <p>국가나 제주도의 지정 목록에서 이 지형을 찾지 못했습니다. <span class="tag guess">추정</span></p>
+</details>
+<details id="s10"><summary>10. 영상과 함께 보기</summary>
+  <!-- 메모: 영상 설명은 YouTube 상세 설명을 읽고 요약함(2026-12-21). -->
+  <ul>
+    <li><a href="https://youtu.be/9BMFMOwfFto" target="_blank">소가 누운 곳, 쇠소깍 — 제주의 고요를 노래하다</a> <span class="src">(소개 영상 · 3분 · 2025년 6월)</span><br>효돈천 하류의 쇠소깍을 '소가 누운 웅덩이의 끝'이라는 뜻으로 소개하며, 담수와 해수가 만나는 하천 지형에 기암괴석과 숲, 고요한 물결이 어우러진 명승지를 담았습니다.</li>
+    <li><a href="https://youtu.be/7K9NeWcEJkU" target="_blank">계곡의 심장, 그 속살을 마주하다 — Nature's Hidden Heart</a> <span class="src">(드론 비행 · 8분 48초 · 2025년 7월)</span><br>사람의 발길이 좀처럼 닿지 않는 곳, 신비한 기암괴석이 감싼 계곡 안쪽으로 드론의 눈으로 조심스럽게 다가갑니다. 바위 하나하나가 자연이 오래 다듬은 작품 같고, 마침내 계곡의 중심을 마주합니다.</li>
+    <li><a href="https://youtu.be/_bOA3CHn0kY" target="_blank">계곡의 속살을 마주하다 — 드론으로 담은 마지막 숨결</a> <span class="src">(Shorts · 2분 55초 · 2025년 7월)</span><br>깊은 계곡 안으로 바위와 물 사이를 지나 계곡의 중심에 닿는 비행을 짧게 담았습니다. 영어 설명과 음악이 함께 있습니다.</li>
+    <li><a href="https://youtu.be/h-PPyae7CFk" target="_blank">쇠소깍, 바위에 새겨진 고요함 — Whispering Water, Soesokkak's Quiet Poetry</a> <span class="src">(천천히 따라가기 · 8분 53초 · 2025년 7월)</span><br>쇠소깍을 천천히 따라가며 바라본 장면들입니다. 햇살에 반짝이는 하얀 바위와 잔잔한 물길, 보트 소리마저 자연에 스며드는 고요한 시간을 담았습니다.</li>
+  </ul>
+</details>
+<details id="s11"><summary>11. 함께 가 볼 만한 곳</summary>
+  <ul>
+    <li><b>지형</b> 갯깍 주상절리대 — 예래동의 해안 주상절리 절벽 (서쪽(차로))</li>
+    <li><b>지형</b> 대포주상절리대 — 중문 해안의 주상절리 명소 (서쪽(차로))</li>
+    <li><b>폭포</b> 천제연폭포 — 중문의 대표 폭포 (서쪽(차로))</li>
+  </ul>
+  <p class="src">맛집·카페는 확인일 기준이며 바뀔 수 있습니다</p>
+</details>
+<details id="s12"><summary>12. 참고 자료</summary>
+  <p class="src">한국민족문화대백과사전 「제주 서귀포 쇠소깍」 · 한국관광공사 대한민국 구석구석 「쇠소깍」 · 국가유산청 지정 정보(유가이드 위키 인용) · 아시아경제·경향신문·시대일보 쇠소깍 소개 기사 · Tony's SkyView YouTube 영상 설명 4편</p>
+</details>
 
-            <!-- 3. 생물 및 생태적 특징 -->
-            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
-                <button onclick="toggleSection(3)" class="w-full flex justify-between items-center p-8 hover:bg-slate-50 transition-all text-left">
-                    <div>
-                        <span class="text-teal-600 text-[10px] font-bold tracking-widest uppercase block mb-1">Biological Ecosystem</span>
-                        <span class="text-2xl font-bold">3. 생태: 기수역의 풍요로움</span>
-                    </div>
-                    <svg id="icon-3" class="rotate-icon w-8 h-8 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-                </button>
-                <div id="content-3" class="content-transition px-8 border-t border-slate-50">
-                    <div class="space-y-6">
-                        <section>
-                            <h4 class="font-bold text-slate-900 mb-2 border-l-4 border-green-500 pl-3">기수역(Brackish Water) 생태계</h4>
-                            <p class="text-sm text-slate-600">민물과 바닷물이 만나는 <span class="highlight">Brackish Water</span> 구역으로, 은어, 숭어, 뱀장어 등 다양한 어류가 서식합니다. 특히 봄철이면 효돈천을 거슬러 올라가는 은어떼를 관찰할 수 있는 중요한 생태 거점입니다.</p>
-                        </section>
-                        <section>
-                            <h4 class="font-bold text-slate-900 mb-2 border-l-4 border-slate-700 pl-3">상록수림과 송림</h4>
-                            <p class="text-sm text-slate-600">주변 암벽에는 상록활엽수와 소나무가 울창하게 자라나 있어, 지형의 회색빛 바위와 바다의 푸른빛을 연결하는 완충 녹지 역할을 합니다. 이는 유네스코 생물권 보전지역 선정의 핵심 사유이기도 합니다.</p>
-                        </section>
-                    </div>
-                </div>
-            </div>
+<!-- 13. 나의 감상: 주인님이 직접 작성. 비어 있으면 이 섹션은 넣지 않음.
+<section id="s13" class="mine">
+  <h2>나의 감상</h2>
+  <p></p>
+</section>
+-->
 
-            <!-- 4. 관광객을 위한 실전 가이드 -->
-            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
-                <button onclick="toggleSection(4)" class="w-full flex justify-between items-center p-8 hover:bg-slate-50 transition-all text-left">
-                    <div>
-                        <span class="text-teal-600 text-[10px] font-bold tracking-widest uppercase block mb-1">Practical Guide</span>
-                        <span class="text-2xl font-bold">4. 체험: 전통과 현대의 조화</span>
-                    </div>
-                    <svg id="icon-4" class="rotate-icon w-8 h-8 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-                </button>
-                <div id="content-4" class="content-transition px-8 border-t border-slate-50">
-                    <div class="space-y-6">
-                        <section>
-                            <h4 class="font-bold text-slate-900 mb-2 border-l-4 border-amber-500 pl-3">테우(Teu)와 나룻배 체험</h4>
-                            <p class="text-sm text-slate-600">제주 전통 뗏목인 <span class="highlight">Teu</span>(테우)를 타고 쇠소깍 내부를 탐방할 수 있습니다. 뱃사공의 입담과 함께 기암괴석의 명칭(사자바위, 독수리바위 등)을 들으며 지형을 입체적으로 감상할 수 있습니다.</p>
-                        </section>
-                        <section>
-                            <h4 class="font-bold text-slate-900 mb-2 border-l-4 border-slate-700 pl-3">드론 및 사진 촬영 포인트</h4>
-                            <ul class="text-xs space-y-3 text-slate-700">
-                                <li>🚁 **Drone:** 민물과 해수가 만나는 경계 지점의 색채 대비($Contrast$)를 담으려면 편광 필터(CPL Filter) 사용을 권장합니다.</li>
-                                <li>📸 **Perspective:** 하효항 방파제 근처에서 쇠소깍 내부를 바라보는 구도는 조면암 절벽의 수직적 위용을 가장 잘 보여줍니다.</li>
-                                <li>⚠️ **Caution:** 체험객이 많으므로 고도 유지와 안전 거리에 각별한 주의가 필요합니다.</li>
-                            </ul>
-                        </section>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-
-    </main>
-
-    <footer class="bg-teal-950 text-teal-500 py-12 px-6 text-center mt-12 border-t border-teal-900">
-        <p class="mb-2 text-sm">Soesokkak: The Mysterious Harmony of Water and Stone</p>
-        <p class="text-[10px] uppercase tracking-[0.3em]">Geological & Cultural Heritage Archive</p>
-    </footer>
-
-    <script>
-        function toggleSection(id) {
-            const content = document.getElementById(`content-${id}`);
-            const icon = document.getElementById(`icon-${id}`);
-            
-            const isActive = content.classList.contains('active');
-            
-            // Close all
-            document.querySelectorAll('.content-transition').forEach(el => el.classList.remove('active'));
-            document.querySelectorAll('.rotate-icon').forEach(el => el.classList.remove('active'));
-            
-            // Toggle clicked
-            if (!isActive) {
-                content.classList.add('active');
-                icon.classList.add('active');
-            }
-        }
-    </script>
+<footer>© Tony's SkyView · <a href="https://skyview.pythonanywhere.com/" target="_blank">skyview.pythonanywhere.com</a></footer>
+</main>
 </body>
 </html>

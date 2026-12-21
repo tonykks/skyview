@@ -1,171 +1,146 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>서귀포 섶섬(숲섬) 지질·생태 가이드</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap');
-        body { font-family: 'Noto Sans KR', sans-serif; background-color: #f0f4f8; }
-        .serif-title { font-family: 'Playfair Display', serif; }
-        .content-transition { transition: max-height 0.6s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.4s ease; overflow: hidden; max-height: 0; opacity: 0; }
-        .content-transition.active { max-height: 4000px; opacity: 1; padding: 2.5rem 0; }
-        .rotate-icon { transition: transform 0.4s ease; }
-        .rotate-icon.active { transform: rotate(180deg); }
-        .highlight { @apply font-bold text-emerald-600; }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>섶섬 — 숲에 덮인 서귀포 앞바다의 파초일엽 섬 | Tony's SkyView</title>
+<meta name="description" content="서귀포시 보목동 앞바다의 숲 덮인 무인도. 삼도(森島)라고도 하며 파초일엽 자생지로 천연기념물 제18호입니다.">
+<meta property="og:title" content="섶섬 | Tony's SkyView">
+<meta property="og:description" content="주상절리 절벽과 분재처럼 솟은 나무, 에메랄드빛 바다를 가진 섶섬">
+<!-- og:image: 썸네일 주소가 정해지면 넣음 [확인 필요] -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"TouristAttraction","name":"섶섬",
+ "alternateName":"Seopseom",
+ "description":"서귀포시 보목동 앞바다의 무인도, 제주 삼도 파초일엽 자생지(천연기념물 제18호)",
+ "geo":{"@type":"GeoCoordinates","latitude":33.22996,"longitude":126.59885},
+ "address":"제주특별자치도 서귀포시 보목동 섶섬 일대"}
+</script>
+<!-- 운영 시 아래 <style>은 공용 places/place.css 로 옮김 (소정방폭포 페이지와 같은 스타일) -->
+<style>
+:root{--bg:#0f1115;--card:#181b22;--line:#2a2f3a;--tx:#e8e8ea;--mut:#9aa0ab;--acc:#e50914;
+ --fact:#2f6fde;--legend:#9b4dde;--view:#2a9d6f;--guess:#c98a1b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);
+ font:16px/1.65 "Noto Sans KR",system-ui,sans-serif}
+main{max-width:820px;margin:auto;padding:16px}
+h1{font-size:1.7rem;margin:.2em 0}h1 small{font-size:.9rem;color:var(--mut);font-weight:400}
+.sub{color:var(--mut);margin:0 0 .6em}
+.badge{display:inline-block;font-size:.75rem;padding:2px 8px;border-radius:99px;background:var(--acc);margin-right:4px}
+.glance{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;background:var(--card);
+ border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:12px 0}
+.glance dt{color:var(--mut);font-size:.85rem}.glance dd{margin:0}
+nav.jump{display:flex;gap:6px;overflow-x:auto;padding:4px 0 10px}
+nav.jump a{flex:none;font-size:.85rem;padding:4px 10px;border:1px solid var(--line);border-radius:99px;color:var(--tx);text-decoration:none}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;margin:8px 0;padding:0 14px}
+summary{cursor:pointer;font-weight:700;padding:12px 0}
+details[open] summary{border-bottom:1px solid var(--line);margin-bottom:8px}
+.tag{font-size:.7rem;font-weight:700;padding:1px 6px;border-radius:4px;margin-right:6px;color:#fff;vertical-align:1px}
+.fact{background:var(--fact)}.legend{background:var(--legend)}.view{background:var(--view)}.guess{background:var(--guess)}
+table{width:100%;border-collapse:collapse;font-size:.9rem}
+td,th{border-bottom:1px solid var(--line);padding:6px;text-align:left}
+a{color:#6ea8ff}
+footer{color:var(--mut);font-size:.8rem;margin:20px 0}
+.feat{border-left:3px solid var(--acc);padding:2px 0 2px 12px;margin:14px 0}
+.feat h3{margin:.2em 0;font-size:1.05rem}.feat .def{color:var(--mut);font-size:.9rem;margin:.2em 0}
+.feat p{margin:.3em 0}.src{color:var(--mut);font-size:.85rem}
+.mine{margin:16px 0;padding:14px;border-radius:10px;background:#1d1a14;border:1px solid #3a3222}
+.mine h2{font-size:1.1rem;margin:0 0 .4em}
+</style>
 </head>
-<body class="text-slate-900 leading-relaxed">
+<body>
+<main>
 
-    <!-- Hero Section -->
-    <header class="relative bg-emerald-950 text-white py-24 px-6 overflow-hidden">
-        <div class="absolute inset-0 opacity-40 bg-[url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&q=80&w=2070')] bg-cover bg-center"></div>
-        <div class="relative z-10 max-w-5xl mx-auto text-center">
-            <h1 class="serif-title text-4xl md:text-6xl font-bold mb-6 italic">"Nature's Untouched Sanctuary"</h1>
-            <p class="text-xl md:text-2xl text-emerald-100 font-light mb-8 italic">서귀포 섶섬: 조면암 절벽과 상록수의 푸른 서사</p>
-            <div class="flex justify-center gap-4">
-                <span class="bg-emerald-600 px-4 py-1 rounded-full text-[10px] font-bold uppercase tracking-tighter">Natural Monument No. 195</span>
-                <span class="bg-blue-600 px-4 py-1 rounded-full text-[10px] font-bold uppercase tracking-tighter">Biosphere Reserve</span>
-            </div>
-        </div>
-    </header>
+<!-- 0. 머리 -->
+<header>
+  <h1>섶섬 <small>Seopseom</small></h1>
+  <p class="sub">숲에 덮인 서귀포 앞바다의 용암돔 섬, 국내 유일의 파초일엽 자생지</p>
+  <span class="badge">천연기념물 제18호</span><span class="badge">공개 제한 무인도</span>
+</header>
 
-    <main class="max-w-4xl mx-auto my-12 px-4">
-        
-        <!-- Intro Card -->
-        <section class="mb-10 bg-white p-8 rounded-3xl shadow-lg border border-slate-100">
-            <h2 class="text-2xl font-bold mb-4 flex items-center">
-                <span class="w-8 h-8 bg-emerald-500 text-white rounded-lg flex items-center justify-center mr-3 text-sm">☘</span>
-                섶섬(Seopseom): 숲이 섬이 된 곳
-            </h2>
-            <p class="text-slate-600 mb-0">
-                서귀포시 보목동 앞바다에 위치한 섶섬은 거대한 조면암 덩어리로 이루어진 무인도입니다. <span class="highlight italic">Supseom</span>(숲섬)이라는 별칭답게 연중 푸른 상록수림이 섬 전체를 뒤덮고 있으며, 아열대 식물의 북한계지로서 학술적 가치가 매우 높습니다.
-            </p>
-        </section>
+<!-- 1. 한눈에 보기 -->
+<dl class="glance">
+  <dt>위치</dt><dd>서귀포시 보목동 앞바다 · 서귀포 해안에서 남쪽으로 약 450m (학술 논문)</dd>
+  <dt>주소</dt><dd>서귀포시 보목동 앞바다</dd>
+  <dt>좌표</dt><dd>33.22996, 126.59885 · <a href="https://skyview.pythonanywhere.com/maps/" target="_blank">SkyView 지도</a></dd>
+  <dt>유형</dt><dd>무인도 · 용암돔 (한국민족문화대백과사전)</dd>
+  <dt>규모</dt><dd>면적 77,023㎡ · 둘레 1,012m · 표고 94.8m (제주관광공사 자료)</dd>
+  <dt>숲</dt><dd>숲에 덮여 있어 숲섬이라 하며 한자로 삼도(森島)</dd>
+  <dt>지정</dt><dd>제주 삼도 파초일엽 자생지 · 천연기념물 제18호 (1962년 12월)</dd>
+  <dt>관람</dt><dd>섬 안으로는 들어갈 수 없는 공개 제한 구역 (2011년부터)</dd>
+</dl>
 
-        <!-- Accordion List -->
-        <div class="space-y-6">
-            
-            <!-- 1. 지질학적 특성 -->
-            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
-                <button onclick="toggleSection(1)" class="w-full flex justify-between items-center p-8 hover:bg-slate-50 transition-all text-left">
-                    <div>
-                        <span class="text-emerald-600 text-[10px] font-bold tracking-widest uppercase block mb-1">Geological Structure</span>
-                        <span class="text-2xl font-bold">1. 지질: 조면암과 주상절리의 거탑</span>
-                    </div>
-                    <svg id="icon-1" class="rotate-icon w-8 h-8 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-                </button>
-                <div id="content-1" class="content-transition px-8 border-t border-slate-50">
-                    <div class="space-y-6">
-                        <section>
-                            <h4 class="font-bold text-slate-900 mb-2 border-l-4 border-orange-500 pl-3">조면암(Trachyte)의 위용</h4>
-                            <p class="text-sm text-slate-600">제주도의 일반적인 현무암과 달리 점성이 강한 <span class="highlight">Trachyte</span>(조면암)질 용암이 솟아올라 형성되었습니다. 이로 인해 섬의 경사가 매우 급하고 웅장한 수직 절벽을 이루고 있습니다.</p>
-                        </section>
-                        <section>
-                            <h4 class="font-bold text-slate-900 mb-2 border-l-4 border-blue-500 pl-3">주상절리(Columnar Jointing)</h4>
-                            <p class="text-sm text-slate-600">섬 주변 해안가에는 용암이 냉각되며 수축하여 만든 수직 기둥 모양의 <span class="highlight">Columnar Jointing</span>이 발달해 있습니다. 파도에 깎여 나간 <span class="highlight">Sea Cliff</span>(해식애)와 동굴들은 지질학적 역동성을 보여줍니다.</p>
-                        </section>
-                    </div>
-                </div>
-            </div>
+<nav class="jump">
+  <a href="#s2">가는 길</a><a href="#s3">이름</a><a href="#s4">지질</a><a href="#s5">전설</a><a href="#s8">생태</a><a href="#s9">지정</a><a href="#s10">영상</a><a href="#s11">주변</a>
+</nav>
 
-            <!-- 2. 생물학적 특성 -->
-            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
-                <button onclick="toggleSection(2)" class="w-full flex justify-between items-center p-8 hover:bg-slate-50 transition-all text-left">
-                    <div>
-                        <span class="text-emerald-600 text-[10px] font-bold tracking-widest uppercase block mb-1">Biological Diversity</span>
-                        <span class="text-2xl font-bold">2. 생태: 아열대 식물의 북방 한계선</span>
-                    </div>
-                    <svg id="icon-2" class="rotate-icon w-8 h-8 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-                </button>
-                <div id="content-2" class="content-transition px-8 border-t border-slate-50">
-                    <div class="space-y-6">
-                        <section>
-                            <h4 class="font-bold text-slate-900 mb-2 border-l-4 border-green-500 pl-3">파초일엽(Pteris baurii) 자생지</h4>
-                            <p class="text-sm text-slate-600">섶섬은 천연기념물 제18호인 <span class="highlight">Pteris baurii</span>(파초일엽)의 천연 북한계지입니다. 꼬리고사리과에 속하는 이 아열대 식물은 한때 멸종 위기에 처했으나 섶섬의 독특한 미세기후 덕분에 자생지를 보존할 수 있었습니다.</p>
-                        </section>
-                        <section>
-                            <h4 class="font-bold text-slate-900 mb-2 border-l-4 border-emerald-500 pl-3">상록수림(Evergreen Forest)</h4>
-                            <p class="text-sm text-slate-600">사계절 내내 푸른 담팔수, 구실잣밤나무, 후박나무 등이 울창한 밀림을 이룹니다. 이 숲은 해양성 기후의 영향을 받아 겨울에도 온난하여 육지와는 전혀 다른 생태계를 형성합니다.</p>
-                        </section>
-                    </div>
-                </div>
-            </div>
+<details id="s2"><summary>2. 위치와 가는 길</summary>
+  <ul>
+    <li>지도: <a href="https://map.kakao.com/link/map/섶섬,33.22996,126.59885" target="_blank">카카오맵</a> ·
+        <a href="https://map.naver.com/p/search/섶섬" target="_blank">네이버지도</a></li>
+    <li>조망: 보목동 바닷가에서 가까운 바다 위의 섬을 볼 수 있습니다. 서귀포 앞바다의 문섬·범섬과 함께 서귀포해양도립공원에 속합니다.</li>
+    <li>접근 제한: 파초일엽 자생지는 2011년부터 공개 제한 구역으로 관리됩니다(학술 논문). 영상으로 살펴보는 곳입니다.</li>
+  </ul>
+</details>
+<details id="s3"><summary>3. 이름의 유래</summary>
+  <p>숲에 덮여 있어서 붙은 이름으로 '숲섬'이라 불리고, 한자로는 삼도(森島)라고 합니다(나무위키). '섶'이 숲을 뜻하는 말이라는 설명으로 이해할 수 있으나 이 해석은 확인하지 못했습니다. <span class="tag guess">추정</span></p>
+</details>
+<details id="s4"><summary>4. 지질과 지형</summary>
+  <p>섶섬은 문섬·범섬과 함께 용암돔으로 분류되는 화산체입니다. 점성이 큰 조면암질 용암이 멀리 흐르지 못하고 쌓여 돔 모양이 되었습니다. 형성 시기는 80만 년 전과 5만~14만 년 전이라는 두 의견이 있습니다(한국민족문화대백과사전).</p>
+  <p>Tony의 영상 설명은 섶섬을 주상절리로 이뤄진 절벽과 분재처럼 솟은 나무, 그 아래의 에메랄드빛 바다를 가진 '바다 위의 작은 금강산'이라고 소개합니다.</p>
+  <div class="feat">
+    <h3>용암돔(Lava Dome)</h3>
+    <p class="def">끈적한 용암이 화구 둘레에서 굳어 만든 돔 모양 화산체입니다.</p>
+    <p><b>이곳에서는</b> 섶섬이 문섬·범섬과 같은 용암돔으로 분류됩니다.</p>
+    <p><b>영상에서</b> 「에메랄드빛 바다 위에 떠오른 작은 금강산, 섶섬」</p>
+    <p><b>형성 원리</b> 점성이 큰 조면암질 용암은 멀리 흐르지 못하고 쌓여 돔이 됩니다.</p>
+  </div>
+  <div class="feat">
+    <h3>주상절리(Columnar Jointing)</h3>
+    <p class="def">식으며 수축한 용암이 기둥 모양으로 갈라진 틈입니다.</p>
+    <p><b>이곳에서는</b> 영상 설명은 섶섬의 절벽을 주상절리로 이뤄졌다고 소개합니다.</p>
+    <p><b>영상에서</b> 「[감성 드론 여행] 섶섬이 나를 부르네」</p>
+    <p><b>형성 원리</b> 용암이 식으며 부피가 줄어 기둥 모양 틈이 생기고, 파도가 깎아 단면이 드러납니다.</p>
+  </div>
+</details>
+<details id="s5"><summary>5. 신화와 전설</summary>
+  <p>이 섬에 얽힌 전설·설화는 이번 조사에서 찾지 못했습니다.</p>
+</details>
+<details id="s8"><summary>8. 생태</summary>
+  <p>섶섬은 우리나라에서 파초일엽이 자연 상태로 자라는 유일한 곳이며, 자연적으로 분포할 수 있는 가장 북쪽 한계로 알려져 있습니다. 1949년 처음 발견되었고, 해방 이후 땔감과 채취로 자생지가 크게 훼손되어 거의 사라질 뻔했으나 이식·복원으로 명맥을 잇고 있다고 합니다(학술 논문).</p>
+  <p>섬을 둘러싼 바다에는 연산호 군락이 있어 천연기념물 제442호 제주연안 연산호 군락으로 지정되어 있다고 소개됩니다(나무위키). 이 군락이 섶섬 앞바다 몇 곳인지는 확인하지 못했습니다. <span class="tag guess">추정</span></p>
+  <p>Tony의 영상 설명은 섶섬 앞바다가 스노클링 명소처럼 바닷속이 맑게 비친다고 적었습니다.</p>
+</details>
+<details id="s9"><summary>9. 지정·보호 현황</summary>
+  <p>제주 삼도 파초일엽 자생지는 1962년 12월 천연기념물 제18호로 지정되었습니다. 서귀포해양도립공원에도 속합니다.</p>
+</details>
+<details id="s10"><summary>10. 영상과 함께 보기</summary>
+  <ul>
+    <li><a href="https://youtu.be/Gc1ghH1RYeU" target="_blank">에메랄드빛 바다 위에 떠오른 작은 금강산 | 섶섬</a> <span class="src">(짧은 영상 · 2분 38초 · 2025년 6월)</span><br>처음엔 그냥 바위섬인 줄 알았지만 드론으로 보니 바다 위에 떠오른 작은 금강산이었다고 소개합니다. 초록빛 나무, 회색 바위, 에메랄드빛 바다를 담았습니다.</li>
+    <li><a href="https://youtu.be/fBgVpjm_Sfs" target="_blank">에메랄드빛 바다 위에 떠오른 작은 금강산, 섶섬</a> <span class="src">(소개 영상 · 4분 00초 · 2025년 6월)</span><br>위 짧은 영상을 길게 풀어 담은 영상으로, 마음이 잠시 멈추는 순간을 담았습니다. DJI Air 3로 촬영했습니다.</li>
+    <li><a href="https://youtu.be/MYrAir0If2g" target="_blank">[감성 드론 여행] 섶섬이 나를 부르네 – 바다 위 금강산, 에메랄드빛 절경</a> <span class="src">(드론 여행 · 15분 39초 · 2025년 6월)</span><br>주상절리 절벽과 분재처럼 솟은 나무, 에메랄드빛 바다를 드론으로 따라갑니다. 동남아 스노클링 명소처럼 바닷속이 맑게 보이고 섬 전체가 작은 낙원 같았다고 적었습니다.</li>
+    <li><a href="https://youtu.be/gRbIelzHecU" target="_blank">섶섬 | 시간과 인내로 깎은 美</a> <span class="src">(짧은 영상 · 2분 54초 · 2025년 7월)</span><br>파도와 바람을 온몸으로 맞으며 견뎌 온 섶섬의 거친 포말에 깎인 바위와 세월의 흔적을 담았습니다.</li>
+    <li><a href="https://youtu.be/8q55ruguf1A" target="_blank">섶섬 | 시간과 인내로 깎은 美</a> <span class="src">(긴 영상 · 8분 43초 · 2025년 7월)</span><br>같은 제목의 긴 영상으로, 시간과 인내, 침묵의 힘이 빚은 풍경을 담았습니다. 촬영지는 서귀포시 보목동 섶섬 일대입니다.</li>
+  </ul>
+</details>
+<details id="s11"><summary>11. 함께 가 볼 만한 곳</summary>
+  <ul>
+    <li><b>섬</b> 문섬 — 이웃한 용암돔 섬 (서쪽 바다)</li>
+    <li><b>섬</b> 범섬 — 문섬·범섬 천연보호구역의 다른 섬 (서쪽 바다)</li>
+    <li><b>다리</b> 새연교 — 서귀포항 곁의 보행 다리 (서쪽)</li>
+  </ul>
+  <p class="src">맛집·카페는 확인일 기준이며 바뀔 수 있습니다</p>
+</details>
+<details id="s12"><summary>12. 참고 자료</summary>
+  <p class="src">한국민족문화대백과사전 「문섬·범섬 천연보호구역」 · 한국민족문화대백과사전 「제주 삼도 파초일엽 자생지」 · 신진호 외 「천연기념물 제주 삼도 파초일엽 자생지 생육 및 관리 현황 연구」(한국환경생태학회지, 2019) · 서울신문 「제주 산방산·섶섬 10년간 출입 제한」 · 나무위키 「섶섬」 · Tony's SkyView YouTube 영상 설명 5편</p>
+</details>
 
-            <!-- 3. 전설과 신화 -->
-            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
-                <button onclick="toggleSection(3)" class="w-full flex justify-between items-center p-8 hover:bg-slate-50 transition-all text-left">
-                    <div>
-                        <span class="text-indigo-600 text-[10px] font-bold tracking-widest uppercase block mb-1">Myth & Folklore</span>
-                        <span class="text-2xl font-bold">3. 문화: 용이 되지 못한 구렁이 전설</span>
-                    </div>
-                    <svg id="icon-3" class="rotate-icon w-8 h-8 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-                </button>
-                <div id="content-3" class="content-transition px-8 border-t border-slate-50">
-                    <div class="space-y-6">
-                        <section>
-                            <h4 class="font-bold text-slate-900 mb-2 border-l-4 border-indigo-500 pl-3">용이 되고 싶었던 구렁이</h4>
-                            <p class="text-sm text-slate-600 italic">"한 번만 더 기회가 있었다면..."</p>
-                            <p class="text-sm text-slate-600 mt-2">옛날 섶섬에 거대한 구렁이가 살고 있었습니다. 이 구렁이는 용이 되어 하늘로 승천하기 위해 매달 용왕에게 기도를 드렸으나 결국 뜻을 이루지 못하고 섬의 수호신이 되었다는 전설이 전해집니다. 이 전설은 섶섬의 험준하고 신비로운 분위기를 더욱 자아냅니다.</p>
-                        </section>
-                        <section>
-                            <h4 class="font-bold text-slate-900 mb-2 border-l-4 border-slate-700 pl-3">보목동 사람들의 삶</h4>
-                            <p class="text-sm text-slate-600">마을 사람들에게 섶섬은 땔감(<span class="highlight">Firewood</span>)을 제공하던 고마운 섬이었습니다. '섶'이라는 말 자체가 땔감을 뜻하는 제주 방언에서 유래한 만큼, 인간과 자연이 공생해온 역사가 깃들어 있습니다.</p>
-                        </section>
-                    </div>
-                </div>
-            </div>
+<!-- 13. 나의 감상: 주인님이 직접 작성. 비어 있으면 이 섹션은 넣지 않음.
+<section id="s13" class="mine">
+  <h2>나의 감상</h2>
+  <p></p>
+</section>
+-->
 
-            <!-- 4. 관광객을 위한 특징 -->
-            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
-                <button onclick="toggleSection(4)" class="w-full flex justify-between items-center p-8 hover:bg-slate-50 transition-all text-left">
-                    <div>
-                        <span class="text-amber-600 text-[10px] font-bold tracking-widest uppercase block mb-1">Visitor Guide</span>
-                        <span class="text-2xl font-bold">4. 관광: 낚시와 스쿠버다이빙의 메카</span>
-                    </div>
-                    <svg id="icon-4" class="rotate-icon w-8 h-8 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-                </button>
-                <div id="content-4" class="content-transition px-8 border-t border-slate-50">
-                    <div class="space-y-6">
-                        <section>
-                            <h4 class="font-bold text-slate-900 mb-2 border-l-4 border-amber-500 pl-3">해양 레저의 천국</h4>
-                            <p class="text-sm text-slate-600">섶섬 주변은 한류와 난류가 만나는 지점으로 어족 자원이 매우 풍부합니다. 특히 <span class="highlight">Scuba Diving</span> 포인트로 유명하여 화려한 연산호 군락을 관찰할 수 있으며, 벵에돔 낚시꾼들에게는 꿈의 포인트로 불립니다.</p>
-                        </section>
-                        <section>
-                            <h4 class="font-bold text-slate-900 mb-2 border-l-4 border-slate-700 pl-3">관람 매너 및 규제</h4>
-                            <p class="text-sm text-slate-600">무인도이며 천연기념물 보호구역이므로 일반인의 상륙은 엄격히 제한됩니다. 하지만 보목항에서 출발하는 유람선이나 보트를 통해 선상 관람이 가능하며, 섶섬이 보이는 <span class="highlight">Soesokkak</span>(쇠소깍) 해변이나 보목항 방파제에서 바라보는 경관이 매우 아름답습니다.</p>
-                        </section>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-
-    </main>
-
-    <footer class="bg-emerald-950 text-emerald-500 py-12 px-6 text-center mt-12 border-t border-emerald-900">
-        <p class="mb-2 text-sm">Seopseom: The Evergreen Gem of Seogwipo</p>
-        <p class="text-[10px] uppercase tracking-[0.3em]">Geological & Biological Archive Project</p>
-    </footer>
-
-    <script>
-        function toggleSection(id) {
-            const content = document.getElementById(`content-${id}`);
-            const icon = document.getElementById(`icon-${id}`);
-            
-            const isActive = content.classList.contains('active');
-            
-            // Close all
-            document.querySelectorAll('.content-transition').forEach(el => el.classList.remove('active'));
-            document.querySelectorAll('.rotate-icon').forEach(el => el.classList.remove('active'));
-            
-            // Toggle clicked
-            if (!isActive) {
-                content.classList.add('active');
-                icon.classList.add('active');
-            }
-        }
-    </script>
+<footer>© Tony's SkyView · <a href="https://skyview.pythonanywhere.com/" target="_blank">skyview.pythonanywhere.com</a></footer>
+</main>
 </body>
 </html>

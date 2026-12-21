@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>제주 서부 지질·인문 탐방 가이드</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap');
+        body { font-family: 'Noto Sans KR', sans-serif; background-color: #f8fafc; }
+        .serif-title { font-family: 'Playfair Display', serif; }
+        .content-transition { transition: max-height 0.6s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.4s ease; overflow: hidden; max-height: 0; opacity: 0; }
+        .content-transition.active { max-height: 4000px; opacity: 1; padding: 2.5rem 0; }
+        .rotate-icon { transition: transform 0.4s ease; }
+        .rotate-icon.active { transform: rotate(180deg); }
+        .highlight { @apply font-bold text-orange-600; }
+    </style>
+</head>
+<body class="text-slate-900 leading-relaxed">
+
+    <!-- Hero Section -->
+    <header class="relative bg-slate-950 text-white py-24 px-6 overflow-hidden">
+        <div class="absolute inset-0 opacity-40 bg-[url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&q=80&w=2070')] bg-cover bg-center"></div>
+        <div class="relative z-10 max-w-5xl mx-auto text-center">
+            <h1 class="serif-title text-4xl md:text-6xl font-bold mb-6 italic">"Knowing is Seeing"</h1>
+            <p class="text-xl md:text-2xl text-slate-300 font-light mb-8 italic">아는 만큼 보이는 제주 서부 지질·인문 기행</p>
+            <div class="flex justify-center gap-4">
+                <span class="bg-orange-600 px-4 py-1 rounded-full text-[10px] font-bold uppercase tracking-tighter">UNESCO Global Geopark</span>
+                <span class="bg-blue-600 px-4 py-1 rounded-full text-[10px] font-bold uppercase tracking-tighter">Historic Site No. 412</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto my-12 px-4">
+        
+        <!-- Intro Card -->
+        <section class="mb-10 bg-white p-8 rounded-3xl shadow-lg border border-slate-100">
+            <h2 class="text-2xl font-bold mb-4 flex items-center">
+                <span class="w-8 h-8 bg-orange-500 text-white rounded-lg flex items-center justify-center mr-3 text-sm">★</span>
+                고산리(Gosan-ri): 자연과 인류의 교차로
+            </h2>
+            <p class="text-slate-600 mb-0">
+                제주도 서쪽 끝 고산리는 지질학적 경이로움인 <span class="highlight italic">Tuff Ring</span>(응회환)과 한반도에서 가장 오래된 신석기 문명이 공존하는 특별한 땅입니다. 이곳에 숨겨진 1만 8천 년의 지질사와 1만 년의 인류사를 소개합니다.
+            </p>
+        </section>
+
+        <!-- Accordion List -->
+        <div class="space-y-6">
+            
+            <!-- 1. 수월봉 -->
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+                <button onclick="toggleSection(1)" class="w-full flex justify-between items-center p-8 hover:bg-slate-50 transition-all text-left">
+                    <div>
+                        <span class="text-orange-600 text-[10px] font-bold tracking-widest uppercase block mb-1">Geological Masterpiece</span>
+                        <span class="text-2xl font-bold">1. 수월봉 (Suwolbong)</span>
+                    </div>
+                    <svg id="icon-1" class="rotate-icon w-8 h-8 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </button>
+                <div id="content-1" class="content-transition px-8 border-t border-slate-50">
+                    <div class="space-y-6">
+                        <section>
+                            <h4 class="font-bold text-slate-900 mb-2 border-l-4 border-orange-500 pl-3">과학적 가치: 화산학의 교과서</h4>
+                            <p class="text-sm text-slate-600">수월봉은 약 18,000년 전 지하 마그마가 차가운 바닷물을 만나 강력하게 폭발하며 형성된 <span class="highlight">Hydrovolcanic Eruption</span>(수성 화산 폭발)의 산물입니다. 해안 절벽의 평행한 층리는 화산 쇄설물이 가스와 섞여 빠르게 흐르며 쌓인 <span class="highlight">Pyroclastic Surge</span>(화산쇄설류)의 흔적으로, 세계 최고 수준의 보존 상태를 자랑합니다.</p>
+                        </section>
+                        <section>
+                            <h4 class="font-bold text-slate-900 mb-2 border-l-4 border-blue-500 pl-3">슬픈 전설: 녹고물 신화</h4>
+                            <p class="text-sm text-slate-600">어머니의 병을 고치려다 절벽에서 떨어진 누이 '수월'과 동생 '녹고'의 전설이 깃들어 있습니다. 수월봉 해안 절벽에서 흘러나오는 용천수는 녹고가 흘린 눈물이라 하여 <span class="highlight">'녹고물'</span>이라 불립니다.</p>
+                        </section>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. 생이기정 (Added Section) -->
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+                <button onclick="toggleSection(2)" class="w-full flex justify-between items-center p-8 hover:bg-slate-50 transition-all text-left">
+                    <div>
+                        <span class="text-cyan-600 text-[10px] font-bold tracking-widest uppercase block mb-1">Coastal Cliff of Birds</span>
+                        <span class="text-2xl font-bold">2. 생이기정 (Saeng-i Gijeong)</span>
+                    </div>
+                    <svg id="icon-2" class="rotate-icon w-8 h-8 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </button>
+                <div id="content-2" class="content-transition px-8 border-t border-slate-50">
+                    <div class="space-y-6">
+                        <section>
+                            <h4 class="font-bold text-slate-900 mb-2 border-l-4 border-cyan-500 pl-3">용어의 뜻 (Etymology)</h4>
+                            <p class="text-sm text-slate-600">제주 방언으로 <span class="highlight">'생이'</span>는 새(Bird)를, <span class="highlight">'기정'</span>은 벼랑(Cliff)을 뜻합니다. 즉, '새들이 많이 모여 사는 절벽'이라는 아름다운 순우리말 지명입니다.</p>
+                        </section>
+                        <section>
+                            <h4 class="font-bold text-slate-900 mb-2 border-l-4 border-orange-500 pl-3">지질 및 경관 (Landscape)</h4>
+                            <p class="text-sm text-slate-600">수월봉에서 당산봉으로 이어지는 올레 12코스의 하이라이트 구간입니다. 수직으로 깎아지른 듯한 화산 암벽과 그 아래 펼쳐진 푸른 바다의 조화가 일품입니다. 특히 드론 촬영 시 <span class="highlight">Sea Cliff</span>의 웅장함과 차귀도를 배경으로 한 구도를 한눈에 담을 수 있는 최고의 포인트입니다.</p>
+                        </section>
+                        <section>
+                            <h4 class="font-bold text-slate-900 mb-2 border-l-4 border-blue-500 pl-3">생태적 특징</h4>
+                            <p class="text-sm text-slate-600">실제로 가마우지 등 다양한 바다새들의 서식처이자 휴식처입니다. 절벽 틈사이에 둥지를 틀고 비행하는 새들의 모습은 자연의 생명력을 느끼게 해줍니다.</p>
+                        </section>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. 당산봉 -->
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+                <button onclick="toggleSection(3)" class="w-full flex justify-between items-center p-8 hover:bg-slate-50 transition-all text-left">
+                    <div>
+                        <span class="text-blue-600 text-[10px] font-bold tracking-widest uppercase block mb-1">Spirit of Ancestors</span>
+                        <span class="text-2xl font-bold">3. 당산봉 (Dangsanbong)</span>
+                    </div>
+                    <svg id="icon-3" class="rotate-icon w-8 h-8 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </button>
+                <div id="content-3" class="content-transition px-8 border-t border-slate-50">
+                    <div class="space-y-6">
+                        <section>
+                            <h4 class="font-bold text-slate-900 mb-2 border-l-4 border-orange-500 pl-3">지질 구조: 거대 화산의 심장</h4>
+                            <p class="text-sm text-slate-600">약 14만 년 전 형성된 <span class="highlight">Tuff Cone</span>(응회구)입니다. 분화구 안에 나중에 다시 화산이 폭발하여 생긴 '알오름(<span class="highlight">Cinder Cone</span>)'이 있는 복합 화산체입니다.</p>
+                        </section>
+                        <section>
+                            <h4 class="font-bold text-slate-900 mb-2 border-l-4 border-blue-500 pl-3">문화와 신앙: 뱀 신앙의 성소</h4>
+                            <p class="text-sm text-slate-600">제주의 독특한 뱀 신앙(<span class="highlight">Snake Worship</span>)의 중심지였던 '차귀당'이 있던 곳입니다. 어부들의 안녕을 기원하던 영험한 산으로 알려져 있습니다.</p>
+                        </section>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. 차귀도, 와도, 매바위 -->
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+                <button onclick="toggleSection(4)" class="w-full flex justify-between items-center p-8 hover:bg-slate-50 transition-all text-left">
+                    <div>
+                        <span class="text-green-600 text-[10px] font-bold tracking-widest uppercase block mb-1">Myth & Sea</span>
+                        <span class="text-2xl font-bold">4. 차귀도, 와도, 매바위</span>
+                    </div>
+                    <svg id="icon-4" class="rotate-icon w-8 h-8 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </button>
+                <div id="content-4" class="content-transition px-8 border-t border-slate-50">
+                    <div class="space-y-6">
+                        <section>
+                            <h4 class="font-bold text-slate-900 mb-2 border-l-4 border-orange-500 pl-3">전설: 고종달의 차귀(遮歸)</h4>
+                            <p class="text-sm text-slate-600">중국 지관 고종달이 제주의 혈을 끊고 돌아가는 것을 한라산 신이 매로 변해 막았다는 전설입니다. 그때 변한 매가 <span class="highlight">'매바위'</span>이며, 섬 이름이 돌아감을 막았다는 뜻의 '차귀'가 되었습니다.</p>
+                        </section>
+                        <section>
+                            <h4 class="font-bold text-slate-900 mb-2 border-l-4 border-blue-500 pl-3">섬들의 개성</h4>
+                            <p class="text-sm text-slate-600">붉은 송이(<span class="highlight">Scoria</span>)로 된 차귀도와 누운 사람 형상의 와도는 제주 서부 해안 경관의 완성입니다.</p>
+                        </section>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. 고산리 신석기 유적 -->
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+                <button onclick="toggleSection(5)" class="w-full flex justify-between items-center p-8 hover:bg-slate-50 transition-all text-left">
+                    <div>
+                        <span class="text-red-600 text-[10px] font-bold tracking-widest uppercase block mb-1">Cradle of Civilizations</span>
+                        <span class="text-2xl font-bold">5. 고산리 신석기 최초 유적지</span>
+                    </div>
+                    <svg id="icon-5" class="rotate-icon w-8 h-8 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </button>
+                <div id="content-5" class="content-transition px-8 border-t border-slate-50">
+                    <div class="space-y-6">
+                        <section>
+                            <h4 class="font-bold text-slate-900 mb-2 border-l-4 border-red-500 pl-3">고고학적 가치: 문명의 첫 페이지</h4>
+                            <p class="text-sm text-slate-600">약 10,000년 전 형성된 한반도 최고(最古)의 신석기 마을 유적입니다. <span class="highlight">Neolithic Revolution</span>의 시작을 보여주는 국가 사적 제412호입니다.</p>
+                        </section>
+                        <section>
+                            <h4 class="font-bold text-slate-900 mb-2 border-l-4 border-slate-700 pl-3">고산리식 토기</h4>
+                            <p class="text-sm text-slate-600">풀을 섞어 만든 <span class="highlight">Fiber-tempered Pottery</span>는 고산리만의 독창적인 기술력을 증명합니다.</p>
+                        </section>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer class="bg-slate-900 text-slate-500 py-12 px-6 text-center mt-12 border-t border-slate-800">
+        <p class="mb-2 text-sm">Knowing is Seeing: Geo-Cultural Archive of Jeju</p>
+        <p class="text-[10px] uppercase tracking-[0.3em]">Historic & Geological Exploration Project</p>
+    </footer>
+
+    <script>
+        function toggleSection(id) {
+            const content = document.getElementById(`content-${id}`);
+            const icon = document.getElementById(`icon-${id}`);
+            
+            const isActive = content.classList.contains('active');
+            
+            // Close all
+            document.querySelectorAll('.content-transition').forEach(el => el.classList.remove('active'));
+            document.querySelectorAll('.rotate-icon').forEach(el => el.classList.remove('active'));
+            
+            // Toggle clicked
+            if (!isActive) {
+                content.classList.add('active');
+                icon.classList.add('active');
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,177 +1,144 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>제주 새연교 & 새섬 지질·인문 탐방 가이드</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap');
-        body { font-family: 'Noto Sans KR', sans-serif; background-color: #fdfaf6; }
-        .serif-title { font-family: 'Playfair Display', serif; }
-        .content-transition { transition: max-height 0.6s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.4s ease; overflow: hidden; max-height: 0; opacity: 0; }
-        .content-transition.active { max-height: 4000px; opacity: 1; padding: 2.5rem 0; }
-        .rotate-icon { transition: transform 0.4s ease; }
-        .rotate-icon.active { transform: rotate(180deg); }
-        .highlight { @apply font-bold text-indigo-700; }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>새연교 — 서귀포항과 새섬을 잇는 테우 모양 보행 다리 | Tony's SkyView</title>
+<meta name="description" content="2009년 9월 28일 개통한 서귀포항과 새섬 사이의 보도교. 길이 169m, 주탑 높이 45m이며 제주 전통 배 테우를 형상화했습니다.">
+<meta property="og:title" content="새연교 | Tony's SkyView">
+<meta property="og:description" content="문섬·범섬·섶섬과 한라산이 보이는 서귀포 앞바다의 보도교 새연교">
+<!-- og:image: 썸네일 주소가 정해지면 넣음 [확인 필요] -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"TouristAttraction","name":"새연교",
+ "alternateName":"Saeyeongyo Bridge",
+ "description":"서귀포항과 새섬을 잇는 길이 169m의 보행 전용 사장교, 2009년 개통",
+ "geo":{"@type":"GeoCoordinates","latitude":33.23838,"longitude":126.55902},
+ "address":"제주특별자치도 서귀포시 남성중로 40"}
+</script>
+<!-- 운영 시 아래 <style>은 공용 places/place.css 로 옮김 (소정방폭포 페이지와 같은 스타일) -->
+<style>
+:root{--bg:#0f1115;--card:#181b22;--line:#2a2f3a;--tx:#e8e8ea;--mut:#9aa0ab;--acc:#e50914;
+ --fact:#2f6fde;--legend:#9b4dde;--view:#2a9d6f;--guess:#c98a1b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);
+ font:16px/1.65 "Noto Sans KR",system-ui,sans-serif}
+main{max-width:820px;margin:auto;padding:16px}
+h1{font-size:1.7rem;margin:.2em 0}h1 small{font-size:.9rem;color:var(--mut);font-weight:400}
+.sub{color:var(--mut);margin:0 0 .6em}
+.badge{display:inline-block;font-size:.75rem;padding:2px 8px;border-radius:99px;background:var(--acc);margin-right:4px}
+.glance{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;background:var(--card);
+ border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:12px 0}
+.glance dt{color:var(--mut);font-size:.85rem}.glance dd{margin:0}
+nav.jump{display:flex;gap:6px;overflow-x:auto;padding:4px 0 10px}
+nav.jump a{flex:none;font-size:.85rem;padding:4px 10px;border:1px solid var(--line);border-radius:99px;color:var(--tx);text-decoration:none}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;margin:8px 0;padding:0 14px}
+summary{cursor:pointer;font-weight:700;padding:12px 0}
+details[open] summary{border-bottom:1px solid var(--line);margin-bottom:8px}
+.tag{font-size:.7rem;font-weight:700;padding:1px 6px;border-radius:4px;margin-right:6px;color:#fff;vertical-align:1px}
+.fact{background:var(--fact)}.legend{background:var(--legend)}.view{background:var(--view)}.guess{background:var(--guess)}
+table{width:100%;border-collapse:collapse;font-size:.9rem}
+td,th{border-bottom:1px solid var(--line);padding:6px;text-align:left}
+a{color:#6ea8ff}
+footer{color:var(--mut);font-size:.8rem;margin:20px 0}
+.feat{border-left:3px solid var(--acc);padding:2px 0 2px 12px;margin:14px 0}
+.feat h3{margin:.2em 0;font-size:1.05rem}.feat .def{color:var(--mut);font-size:.9rem;margin:.2em 0}
+.feat p{margin:.3em 0}.src{color:var(--mut);font-size:.85rem}
+.mine{margin:16px 0;padding:14px;border-radius:10px;background:#1d1a14;border:1px solid #3a3222}
+.mine h2{font-size:1.1rem;margin:0 0 .4em}
+</style>
 </head>
-<body class="text-slate-900 leading-relaxed">
+<body>
+<main>
 
-    <!-- Hero Section with Saeyeongyo-like Atmosphere Image -->
-    <header class="relative bg-indigo-950 text-white py-32 px-6 overflow-hidden">
-        <!-- Representative image of a modern bridge at sunset/night in a harbor -->
-        <div class="absolute inset-0 opacity-50 bg-[url('https://images.unsplash.com/photo-1549247796-5d82681dfbf7?auto=format&fit=crop&q=80&w=2070')] bg-cover bg-center"></div>
-        <div class="relative z-10 max-w-5xl mx-auto text-center">
-            <h1 class="serif-title text-4xl md:text-6xl font-bold mb-6 italic">"A Bridge to New Encounters"</h1>
-            <p class="text-xl md:text-2xl text-indigo-100 font-light mb-8 italic">새연교 & 새섬: 서귀포항이 품은 전통과 지질의 하모니</p>
-            <div class="flex justify-center gap-4">
-                <span class="bg-indigo-700 px-4 py-1 rounded-full text-[10px] font-bold uppercase tracking-tighter border border-indigo-400">Night Landmark</span>
-                <span class="bg-blue-600 px-4 py-1 rounded-full text-[10px] font-bold uppercase tracking-tighter">Seogwipo Formation Zone</span>
-            </div>
-        </div>
-    </header>
+<!-- 0. 머리 -->
+<header>
+  <h1>새연교 <small>Saeyeongyo Bridge</small></h1>
+  <p class="sub">서귀포항과 새섬을 잇는 테우 모양의 보행 전용 다리, 새로운 인연을 잇는다는 이름</p>
+  <span class="badge">보행 전용 다리</span><span class="badge">올레 6코스</span>
+</header>
 
-    <main class="max-w-4xl mx-auto my-12 px-4">
-        
-        <!-- Intro Card -->
-        <section class="mb-10 bg-white p-8 rounded-3xl shadow-lg border border-indigo-100">
-            <h2 class="text-2xl font-bold mb-4 flex items-center text-indigo-900">
-                <span class="w-8 h-8 bg-indigo-600 text-white rounded-lg flex items-center justify-center mr-3 text-sm">結</span>
-                새연교 & 새섬: 새로운 인연의 시작
-            </h2>
-            <p class="text-slate-600 mb-0">
-                서귀포항과 새섬을 잇는 <span class="highlight italic">Saeyeongyo</span>는 제주 전통 뗏목인 '테우'를 모티브로 설계된 보도교입니다. 다리를 건너 마주하는 <span class="highlight italic">Saeseom</span>은 육지와 분리된 독립된 생태계와 서귀포층의 신비로운 지질 구조를 간직하고 있어, 드론 촬영 시 인공 구조물과 자연의 완벽한 <span class="highlight">Juxtaposition</span>(병치)을 보여줍니다.
-            </p>
-        </section>
+<!-- 1. 한눈에 보기 -->
+<dl class="glance">
+  <dt>위치</dt><dd>서귀포항과 무인도 새섬 사이 · 서귀포시 남성중로 40</dd>
+  <dt>주소</dt><dd>서귀포시 서귀동 · 서귀포항</dd>
+  <dt>좌표</dt><dd>33.23838, 126.55902 · <a href="https://skyview.pythonanywhere.com/maps/" target="_blank">SkyView 지도</a></dd>
+  <dt>유형</dt><dd>보행 전용 사장교(斜張橋) · 외줄케이블 형식, 국내 최초라고 소개됨</dd>
+  <dt>지은 해</dt><dd>2009년 9월 28일 개통</dd>
+  <dt>규모</dt><dd>길이 169m · 폭 4~7m · 주탑 높이 45m</dd>
+  <dt>모티브</dt><dd>제주 전통 떼배 '테우'의 돛</dd>
+  <dt>입지</dt><dd>새섬을 한 바퀴 도는 1.2km 산책로와 이어지며 제주 올레 6코스에 포함</dd>
+  <dt>관람</dt><dd>상시 개방 · 차량 출입 금지 · 연중무휴 · 안내소 064-760-3471</dd>
+</dl>
 
-        <!-- Accordion List -->
-        <div class="space-y-6">
-            
-            <!-- 1. 새연교의 건축미 -->
-            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
-                <button onclick="toggleSection(1)" class="w-full flex justify-between items-center p-8 hover:bg-slate-50 transition-all text-left">
-                    <div>
-                        <span class="text-indigo-700 text-[10px] font-bold tracking-widest uppercase block mb-1">Architectural Design</span>
-                        <span class="text-2xl font-bold">1. 새연교: 테우를 닮은 사장교</span>
-                    </div>
-                    <svg id="icon-1" class="rotate-icon w-8 h-8 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-                </button>
-                <div id="content-1" class="content-transition px-8 border-t border-slate-50">
-                    <div class="space-y-6">
-                        <section>
-                            <h4 class="font-bold text-slate-900 mb-2 border-l-4 border-indigo-600 pl-3">테우(Tewu) 모티브 설계</h4>
-                            <p class="text-sm text-slate-600">새연교의 상징인 45m 높이의 주탑은 제주 전통 배인 '테우'의 돛대를 형상화했습니다. 이는 최첨단 <span class="highlight">Cable-stayed Bridge</span>(사장교) 공법과 제주의 전통미가 결합된 사례로, 밤이 되면 화려한 LED 조명이 켜져 서귀포항의 야경을 완성합니다.</p>
-                        </section>
-                        <section>
-                            <h4 class="font-bold text-slate-900 mb-2 border-l-4 border-blue-500 pl-3">인연의 의미 (Etymology)</h4>
-                            <p class="text-sm text-slate-600">'새로운 인연을 만드는 다리'라는 뜻을 담고 있습니다. 서귀포항을 찾는 관광객들에게 소중한 추억의 <span class="highlight">Connection</span>(연결)이 되기를 바라는 염원이 담겨 있습니다.</p>
-                        </section>
-                    </div>
-                </div>
-            </div>
+<nav class="jump">
+  <a href="#s2">가는 길</a><a href="#s3">이름</a><a href="#s4">지질</a><a href="#s5">전설</a><a href="#s8">생태</a><a href="#s9">지정</a><a href="#s10">영상</a><a href="#s11">주변</a>
+</nav>
 
-            <!-- 2. 새섬의 지질학적 특성 -->
-            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
-                <button onclick="toggleSection(2)" class="w-full flex justify-between items-center p-8 hover:bg-slate-50 transition-all text-left">
-                    <div>
-                        <span class="text-amber-700 text-[10px] font-bold tracking-widest uppercase block mb-1">Geological Strata</span>
-                        <span class="text-2xl font-bold">2. 지질: 서귀포층과 퇴적의 기록</span>
-                    </div>
-                    <svg id="icon-2" class="rotate-icon w-8 h-8 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-                </button>
-                <div id="content-2" class="content-transition px-8 border-t border-slate-50">
-                    <div class="space-y-6">
-                        <section>
-                            <h4 class="font-bold text-slate-900 mb-2 border-l-4 border-amber-600 pl-3">서귀포층 (Seogwipo Formation)</h4>
-                            <p class="text-sm text-slate-600">새섬 해안가에서는 약 180만 년 전에서 40만 년 전에 형성된 <span class="highlight">Sedimentary Layers</span>(퇴적층)인 서귀포층을 관찰할 수 있습니다. 수평으로 길게 뻗은 퇴적층은 과거 이곳이 얕은 바다였음을 증명하는 다양한 조개 화석과 생흔 화석을 품고 있습니다.</p>
-                        </section>
-                        <section>
-                            <h4 class="font-bold text-slate-900 mb-2 border-l-4 border-slate-500 pl-3">조면암질 현무암</h4>
-                            <p class="text-sm text-slate-600">섬의 기반은 조면암질 현무암으로 이루어져 있어 일반적인 제주 현무암보다 밝은 색을 띠기도 합니다. 파도에 의한 <span class="highlight">Marine Erosion</span>(해식 작용)으로 형성된 기암괴석들은 드론으로 저고도 비행 시 매우 역동적인 텍스처를 선사합니다.</p>
-                        </section>
-                    </div>
-                </div>
-            </div>
+<details id="s2"><summary>2. 위치와 가는 길</summary>
+  <ul>
+    <li>지도: <a href="https://map.kakao.com/link/map/새연교,33.23838,126.55902" target="_blank">카카오맵</a> ·
+        <a href="https://map.naver.com/p/search/새연교" target="_blank">네이버지도</a></li>
+    <li>걷는 길: 다리를 건너 새섬에 들어가면 1.2km 산책로, 광장, 숲속 산책로, 포토존이 있습니다. 제주 올레 6코스가 지납니다.</li>
+    <li>이용: 보행자 전용이라 차량은 들어갈 수 없습니다. 주차가 가능하고 화장실, 편의점, 음료대가 있습니다(한국관광공사).</li>
+    <li>문의: 새연교 안내소 064-760-3471. 하절기 음악분수와 불꽃놀이 등 상설 프로그램은 일정을 확인하세요.</li>
+  </ul>
+</details>
+<details id="s3"><summary>3. 이름의 유래</summary>
+  <p>새로운 인연을 만들어 가는 다리라는 뜻을 담았습니다. 새섬과 서귀포를 잇는 '새'와 인연(緣)을 더한 이름으로 이해할 수 있으나 자세한 작명 경위는 확인하지 못했습니다. <span class="tag guess">추정</span></p>
+  <p>새섬은 예전에는 썰물 때만 들어갈 수 있었고, 2009년 9월 다리가 놓이면서 새로운 명소가 되었다고 합니다(서울신문).</p>
+</details>
+<details id="s4"><summary>4. 지질과 지형</summary>
+  <p>새연교에서는 서귀포항과 문섬, 범섬, 섶섬 같은 서귀포 앞바다 섬들과 한라산 원경이 한눈에 들어옵니다(제주관광공사 자료 등). 새섬은 면적 102,329㎡의 무인도입니다(뉴시스).</p>
+  <div class="feat">
+    <h3>사장교(Cable-stayed Bridge)</h3>
+    <p class="def">탑에서 비스듬히 뻗은 케이블로 다리 상판을 매다는 형식의 다리입니다.</p>
+    <p><b>이곳에서는</b> 새연교는 국내 최초의 외줄케이블 사장교라고 소개됩니다.</p>
+    <p><b>영상에서</b> 「인연을 잇다 – A Walk to Remember」에서 다리 전경을 볼 수 있습니다.</p>
+    <p><b>형성 원리</b> 탑 하나에 케이블을 모아 상판을 지탱하므로 기둥을 많이 세우지 않고도 긴 거리를 건널 수 있습니다.</p>
+  </div>
+  <div class="feat">
+    <h3>테우 모양의 주탑</h3>
+    <p class="def">제주 전통 떼배 테우의 돛을 본뜬 높이 45m의 탑입니다.</p>
+    <p><b>이곳에서는</b> 다리 가운데 솟은 주탑이 바람과 돛을 형상화했습니다. 야간에는 LED 조명이 켜집니다.</p>
+    <p><b>영상에서</b> 「인연을 잇다 – A Walk to Remember - 새연교」</p>
+    <p><b>형성 원리</b> 서귀포 앞바다의 삶과 함께해 온 배의 이미지를 다리의 상징으로 삼았습니다.</p>
+  </div>
+</details>
+<details id="s5"><summary>5. 신화와 전설</summary>
+  <p>이 다리에 얽힌 전설·설화는 이번 조사에서 찾지 못했습니다.</p>
+</details>
+<details id="s8"><summary>8. 생태</summary>
+  <p>새섬은 새섬 도시 자연공원으로 정비되어 생태를 관찰할 수 있다고 소개됩니다(한국관광공사). 구체적인 생태 조사 자료는 찾지 못했습니다.</p>
+</details>
+<details id="s9"><summary>9. 지정·보호 현황</summary>
+  <p>국가나 제주도의 지정 목록에서 새연교를 찾지 못했습니다. <span class="tag guess">추정</span></p>
+</details>
+<details id="s10"><summary>10. 영상과 함께 보기</summary>
+  <ul>
+    <li><a href="https://youtu.be/GndkeWJq44c" target="_blank">인연을 잇다 – A Walk to Remember - 새연교</a> <span class="src">(소개 영상 · 1분 52초 · 2025년 6월)</span><br>서귀포항과 무인도 새섬을 잇는 새연교를 '새로운 인연을 만들어 가는 다리'로 소개합니다. 차량이 들어갈 수 없는 보도교로 올레 6코스에 포함되며 뮤직벤치, 산책로, 이벤트 공연지가 있다고 하고, 다리 전경과 새섬까지 이어지는 여정을 담았습니다.</li>
+    <li><a href="https://youtu.be/RziweCBLqj8" target="_blank">인연을 잇다 – A Walk to Remember – 인연을 잇는 다리 새연교</a> <span class="src">(소개 영상 · 1분 52초 · 2025년 6월)</span><br>위 영상과 같은 내용의 다른 제목 업로드입니다.</li>
+  </ul>
+</details>
+<details id="s11"><summary>11. 함께 가 볼 만한 곳</summary>
+  <ul>
+    <li><b>섬</b> 범섬 — 다리에서 남서쪽 바다에 보임 (조망)</li>
+    <li><b>섬</b> 문섬 — 다리에서 보이는 앞바다 섬 (조망)</li>
+    <li><b>섬</b> 섶섬 — 다리에서 보이는 동쪽의 섬 (조망)</li>
+    <li><b>바위</b> 외돌개 — 서쪽으로 이어지는 올레길 명소 (서쪽)</li>
+  </ul>
+  <p class="src">맛집·카페는 확인일 기준이며 바뀔 수 있습니다</p>
+</details>
+<details id="s12"><summary>12. 참고 자료</summary>
+  <p class="src">한국관광공사 한국관광정보 「새연교」 · 서울신문 「[新 국토기행] 제주 서귀포」(2015) · 뉴시스 새섬 관련 기사(2026) · Tony's SkyView YouTube 영상 설명 2편</p>
+</details>
 
-            <!-- 3. 이름의 유래와 식생 -->
-            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
-                <button onclick="toggleSection(3)" class="w-full flex justify-between items-center p-8 hover:bg-slate-50 transition-all text-left">
-                    <div>
-                        <span class="text-emerald-700 text-[10px] font-bold tracking-widest uppercase block mb-1">Ecology & Origin</span>
-                        <span class="text-2xl font-bold">3. 생태: 억새와 상록수의 섬</span>
-                    </div>
-                    <svg id="icon-3" class="rotate-icon w-8 h-8 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-                </button>
-                <div id="content-3" class="content-transition px-8 border-t border-slate-50">
-                    <div class="space-y-6">
-                        <section>
-                            <h4 class="font-bold text-slate-900 mb-2 border-l-4 border-emerald-600 pl-3">새(草)섬의 의미</h4>
-                            <p class="text-sm text-slate-600">새섬의 '새'는 조류(Bird)가 아니라, 지붕을 잇는 데 쓰이는 억새의 일종인 <span class="highlight italic">Sae</span>(띠)를 의미합니다. 과거 이 섬에 띠풀이 많아 '새섬'이라 불렸으며 한자로는 모도(茅島)라고 표기합니다.</p>
-                        </section>
-                        <section>
-                            <h4 class="font-bold text-slate-900 mb-2 border-l-4 border-green-500 pl-3">난대림 식생</h4>
-                            <p class="text-sm text-slate-600">섬 내부 탐방로를 따라 걷다 보면 돈나무, 후박나무 등 제주 자생 상록수림이 울창하게 자생하고 있습니다. 육지와 가깝지만 섬이라는 고립된 환경 덕분에 독특한 <span class="highlight">Island Ecosystem</span>을 유지하고 있습니다.</p>
-                        </section>
-                    </div>
-                </div>
-            </div>
+<!-- 13. 나의 감상: 주인님이 직접 작성. 비어 있으면 이 섹션은 넣지 않음.
+<section id="s13" class="mine">
+  <h2>나의 감상</h2>
+  <p></p>
+</section>
+-->
 
-            <!-- 4. 관광객 및 드론 강사 가이드 -->
-            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
-                <button onclick="toggleSection(4)" class="w-full flex justify-between items-center p-8 hover:bg-slate-50 transition-all text-left">
-                    <div>
-                        <span class="text-indigo-700 text-[10px] font-bold tracking-widest uppercase block mb-1">Practical Information</span>
-                        <span class="text-2xl font-bold">4. 탐방: 서귀포항의 야경을 담는 법</span>
-                    </div>
-                    <svg id="icon-4" class="rotate-icon w-8 h-8 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-                </button>
-                <div id="content-4" class="content-transition px-8 border-t border-slate-50">
-                    <div class="space-y-6">
-                        <section>
-                            <h4 class="font-bold text-slate-900 mb-2 border-l-4 border-amber-600 pl-3">산책로 코스</h4>
-                            <p class="text-sm text-slate-600">새섬 한 바퀴를 도는 탐방로는 약 1.2km로 평탄하여 20~30분이면 충분합니다. 서귀포항의 분주함과 바다 너머 섶섬, 문섬을 동시에 조망할 수 있는 최적의 힐링 코스입니다.</p>
-                        </section>
-                        <div class="bg-indigo-50 p-6 rounded-2xl border border-indigo-100">
-                            <h5 class="font-bold text-xs mb-3 flex items-center text-indigo-900">
-                                <span class="mr-2">🛸</span> Drone Master's Perspective
-                            </h5>
-                            <ul class="text-[11px] text-slate-700 space-y-2">
-                                <li>📸 **Symmetry & Geometry:** 새연교의 주탑과 케이블이 만드는 대칭 구조를 정면 혹은 수직(90도)으로 촬영해 보세요.</li>
-                                <li>📸 **Harbor Contrast:** 정박된 배들과 현대적인 다리, 그리고 태고의 퇴적층이 한 샷에 들어오는 <span class="highlight">Wide Angle</span> 샷은 서귀포의 정체성을 잘 보여줍니다.</li>
-                                <li>⚠️ **Interference:** 항구 주변이므로 전파 간섭이 심할 수 있으며, 야간 비행 시 특별 허가가 필요할 수 있음을 유의하십시오.</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-
-    </main>
-
-    <footer class="bg-indigo-950 text-indigo-500 py-12 px-6 text-center mt-12 border-t border-indigo-900">
-        <p class="mb-2 text-sm italic">"Where tradition meets modernity, a new relationship begins."</p>
-        <p class="text-[10px] uppercase tracking-[0.3em]">Saeyeongyo & Saeseom Heritage Archive</p>
-    </footer>
-
-    <script>
-        function toggleSection(id) {
-            const content = document.getElementById(`content-${id}`);
-            const icon = document.getElementById(`icon-${id}`);
-            
-            const isActive = content.classList.contains('active');
-            
-            // Close all
-            document.querySelectorAll('.content-transition').forEach(el => el.classList.remove('active'));
-            document.querySelectorAll('.rotate-icon').forEach(el => el.classList.remove('active'));
-            
-            // Toggle clicked
-            if (!isActive) {
-                content.classList.add('active');
-                icon.classList.add('active');
-            }
-        }
-    </script>
+<footer>© Tony's SkyView · <a href="https://skyview.pythonanywhere.com/" target="_blank">skyview.pythonanywhere.com</a></footer>
+</main>
 </body>
 </html>
