@@ -1,183 +1,151 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="color-scheme" content="light dark" />
-  <title>산방산 Tafoni(타포니) 해설 — 자연이 새긴 지질학적 문장</title>
-  <style>
-    :root {
-      --bg: #0f172a; --card: #1e293b; --text: #f8fafc; --muted: #94a3b8;
-      --accent: #38bdf8; --accent-soft: rgba(56, 189, 248, 0.1);
-      --warn: #fbbf24; --warn-soft: rgba(251, 191, 36, 0.1);
-      --line: #334155; --max-w: 720px; --radius: 20px;
-    }
-    @media (prefers-color-scheme: light) {
-      :root { --bg: #f1f5f9; --card: #ffffff; --text: #0f172a; --muted: #64748b; --line: #e2e8f0; }
-    }
-    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
-    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; word-break: keep-all; }
-    
-    .banner { 
-      width: 100%; height: 280px; background: #000; overflow: hidden; position: relative;
-      display: flex; align-items: center; justify-content: center;
-    }
-    .banner img { width: 100%; height: 100%; object-fit: cover; opacity: 0.8; }
-    .banner-overlay {
-      position: absolute; bottom: 0; left: 0; right: 0; 
-      padding: 40px 20px 20px;
-      background: linear-gradient(transparent, var(--bg));
-    }
-
-    .container { max-width: var(--max-w); margin: 0 auto; padding: 0 20px 80px; }
-    header h1 { font-size: 28px; margin: 0 0 8px; letter-spacing: -0.03em; }
-    .subtitle { color: var(--muted); font-size: 16px; margin-bottom: 24px; }
-
-    section { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; margin-bottom: 20px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); }
-    h2 { font-size: 18px; margin: 0 0 16px; display: flex; align-items: center; gap: 8px; color: var(--accent); }
-    
-    .definition { font-size: 17px; font-weight: 600; padding: 16px; background: var(--accent-soft); border-radius: 12px; border-left: 4px solid var(--accent); }
-    
-    .info-grid { display: grid; gap: 12px; margin-top: 16px; }
-    .info-item { padding: 12px; border: 1px solid var(--line); border-radius: 12px; font-size: 14px; }
-    .info-item b { display: block; color: var(--accent); margin-bottom: 4px; }
-
-    .step-list { padding: 0; list-style: none; counter-reset: step; }
-    .step-list li { position: relative; padding-left: 40px; margin-bottom: 16px; }
-    .step-list li::before { 
-      counter-increment: step; content: counter(step); 
-      position: absolute; left: 0; top: 0; width: 28px; height: 28px;
-      background: var(--accent); color: #fff; border-radius: 50%;
-      display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 14px;
-    }
-
-    .checklist-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 16px; }
-    button { 
-      padding: 14px; border-radius: 14px; border: 1px solid var(--line); 
-      background: var(--card); color: var(--text); cursor: pointer; font-weight: 600; font-size: 14px;
-      transition: all 0.2s;
-    }
-    button.active { background: var(--accent); color: white; border-color: var(--accent); }
-    #check-content { padding: 16px; border-radius: 14px; background: var(--accent-soft); display: none; font-size: 15px; border: 1px dashed var(--accent); }
-
-    .qa-item { margin-bottom: 12px; padding: 12px; border-radius: 12px; background: var(--warn-soft); border-left: 4px solid var(--warn); }
-    .qa-q { font-weight: bold; margin-bottom: 4px; font-size: 14px; }
-    .qa-a { color: var(--muted); font-size: 14px; }
-
-    .summary { font-style: italic; border-top: 1px solid var(--line); padding-top: 16px; margin-top: 16px; font-size: 14px; color: var(--muted); }
-    
-    footer { text-align: center; color: var(--muted); font-size: 12px; margin-top: 40px; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>타포니 해설 — 바위벽에 생기는 구멍의 지질학 | Tony's SkyView</title>
+<meta name="description" content="타포니(Tafoni)가 무엇이고 왜 생기는지, 염풍화와 껍질경화를 중심으로 지질학적으로 설명하는 해설 페이지입니다.">
+<style>
+body{font-family:system-ui,"Malgun Gothic",sans-serif;line-height:1.75;color:#222;margin:0;background:#f7f6f3}
+main{max-width:760px;margin:0 auto;padding:24px 18px 60px}
+h1{font-size:1.8rem;margin:.2em 0}
+h2{font-size:1.2rem;margin:0 0 .6em}
+section{background:#fff;border:1px solid #e3e0d8;border-radius:10px;padding:16px 18px;margin:16px 0}
+nav.toc{font-size:.9rem;margin:12px 0}
+nav.toc a{margin-right:10px;white-space:nowrap}
+dfn{font-style:normal;font-weight:700;border-bottom:1px dotted #888}
+.note{font-size:.88rem;color:#555}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+td,th{border:1px solid #ddd;padding:6px 8px;text-align:left;vertical-align:top}
+footer{font-size:.85rem;color:#666;margin-top:30px}
+svg{max-width:100%;height:auto}
+</style>
 </head>
 <body>
+<main>
+<h1>타포니 해설: 바위벽의 구멍</h1>
+<p class="note">타포니가 무엇이고 어떻게 생기는지 지질학 관점에서 풀어 쓴 해설입니다. 특정 장소가 아니라 지형 자체를 다룹니다.</p>
+<nav class="toc">
+<a href="#s01">정의</a><a href="#s02">이름</a><a href="#s03">어디에</a><a href="#s04">원리</a><a href="#s05">껍질경화</a><a href="#s06">다른 요인</a><a href="#s07">비슷한 지형</a><a href="#s08">관찰</a><a href="#s09">오해</a><a href="#s10">제주</a><a href="#s11">요약</a>
+</nav>
 
-  <div class="banner">
-    <!-- GitHub raw URL로 변경하여 이미지 로딩 보장 -->
-    <img src="../images/Tafoni.jpg" alt="Sanbangsan Tafoni" onerror="this.src='https://via.placeholder.com/800x400?text=Sanbangsan+Tafoni'">
-    <div class="banner-overlay"></div>
-  </div>
+<section id="s01">
+<h2>타포니는 알갱이 바위에 파인 구멍 지형이다</h2>
+<p><dfn>Tafoni</dfn>(타포니)는 거의 수직이거나 가파른 바위벽에 생기는 구멍 모양의 풍화 지형입니다. 구멍의 안쪽 벽은 매끄럽게 오목하고, 입구는 둥근 경우가 많습니다. 크기는 1cm보다 작은 것부터 1m를 넘는 것까지 다양합니다. 단수는 tafone입니다.</p>
+<p>주로 화강암이나 사암처럼 광물 알갱이가 모여 이루어진 바위에 생기고, 떼를 지어 한 절벽을 벌집처럼 뒤덮기도 합니다.</p>
+</section>
 
-  <div class="container">
-    <header>
-      <h1>산방산 Tafoni(타포니) 해설</h1>
-      <p class="subtitle">영상을 보기 전과 후, 절벽의 구멍들이 들려주는 지질학적 이야기를 확인하세요.</p>
-    </header>
+<section id="s02">
+<h2>이름은 구멍이라는 뜻으로 알려져 있다</h2>
+<p>타포니라는 말이 학술 문헌에 처음 나온 것은 1882년 코르시카섬 여행기라고 알려져 있습니다. 코르시카어 'taffoni'(구멍)에서 왔다는 설명이 흔하지만, 어원을 직접 밝힌 1차 자료는 이번에 확인하지 못했습니다. [추정]</p>
+<p>한자어로 풍화혈(風化穴)이 비슷한 뜻으로 쓰이지만, 풍화혈은 보통 바위 윗면에 물이 고이는 작은 웅덩이를 가리키는 말이라 같지 않습니다. [추정]</p>
+</section>
 
-    <section>
-      <h2>01. Definition (정의)</h2>
-      <div class="definition">
-        Tafoni (타포니; 穴飾): 암석의 수직 벽면에 벌집 모양으로 형성된 풍화 공동(Weathering Pits)
-      </div>
-      <div class="info-grid">
-        <div class="info-item">
-          <b>Etymology (어원)</b>
-          이탈리아 코르시카어 'Taffoni(구멍)' 또는 그리스어 'Taphos(무덤)'에서 유래했다는 설이 있습니다.
-        </div>
-      </div>
-    </section>
+<section id="s03">
+<h2>소금기 많은 바닷가와 건조한 곳에서 잘 자란다</h2>
+<p>타포니는 어느 기후에서도 생길 수 있지만, 소금이 풍부한 사막과 해안에서 가장 흔합니다. 가장 널리 받아들여지는 설명이 소금 결정의 성장(염풍화)이기 때문입니다.</p>
+<p>우리나라에서도 바닷가와 내륙 모두에서 연구되었습니다. 해안의 예로는 독도 동도 서쪽 해안과 강릉 심곡 해안이 있고, 내륙의 예로는 구미 천생산(역암)과 경주 골굴사 일대가 있습니다. 구미 천생산 연구는 조립질 퇴적암인 역암과 역질사암에서 타포니가 자주 생긴다고 보고합니다.</p>
+</section>
 
-    <section>
-      <h2>02. Mechanism (형성 원리)</h2>
-      <p style="font-size:15px; margin-top:0;">핵심 원인은 <strong>Salt Weathering (염풍화)</strong>입니다.</p>
-      <ul class="step-list">
-        <li><strong>Infiltration (침투):</strong> 바닷바람에 실린 염분이 암석의 미세한 틈새로 스며듭니다.</li>
-        <li><strong>Concentration (농축):</strong> 수분이 증발하면서 구멍 내부의 염분 농도가 높아집니다.</li>
-        <li><strong>Crystallization (결정 성장):</strong> 소금 결정이 자라나며 주변 암석 입자를 밀어내는 물리적 압력을 가합니다.</li>
-        <li><strong>Expansion (확장):</strong> 표면이 조금씩 부서져 나가며 구멍이 점점 커지고 서로 연결됩니다.</li>
-      </ul>
-    </section>
+<section id="s04">
+<h2>핵심 원리는 소금 결정이 바위를 밀어내는 것이다</h2>
+<p><dfn>Salt weathering</dfn>(염풍화, 鹽風化)은 바위틈에 스민 소금물이 마르며 결정으로 자라 주변을 밀어내는 풍화입니다. 단계는 다음과 같습니다.</p>
+<ol>
+<li>바닷바람이나 지하수, 빗물에 실린 염분이 바위의 미세한 틈으로 스며듭니다.</li>
+<li>물이 증발하면서 틈 속 염분 농도가 올라갑니다.</li>
+<li>소금이 결정으로 자라며 알갱이 사이를 벌리는 압력을 줍니다.</li>
+<li>알갱이들이 서로 떨어져 나가는 <dfn>Granular disintegration</dfn>(입상분해, 粒狀分解)이 일어나 표면이 부서집니다.</li>
+<li>부서진 가루는 바람과 비에 씻겨 나가 구멍이 점점 깊고 넓어집니다.</li>
+</ol>
+<p>이 과정이 건조와 습윤이 반복되는 곳에서 되풀이될수록 구멍이 커집니다.</p>
+</section>
 
-    <section>
-      <h2>03. Observation Checklist</h2>
-      <div class="checklist-btns">
-        <button id="btnBefore" onclick="toggleCheck('before')">영상 보기 전</button>
-        <button id="btnAfter" onclick="toggleCheck('after')">영상 본 후</button>
-      </div>
-      <div id="check-content"></div>
-    </section>
+<section id="s05">
+<h2>단단한 껍질 아래 속이 먼저 무르면 구멍이 자란다</h2>
+<p>많은 연구가 소금 작용에 <dfn>Case hardening</dfn>(껍질경화, 殼硬化)을 함께 설명합니다. 바위 겉면에 단단한 얇은 껍질이 생기고, 그 아래 속은 오히려 약해지는(core softening, 속 무름) 현상입니다. 껍질이 한 번 깨져 구멍이 열리면, 무른 속이 빠르게 파이고 껍질은 오래 남아 아치와 창문 모양이 됩니다.</p>
+<svg viewBox="0 0 360 150" role="img" aria-label="바위 단면: 단단한 껍질 아래 속이 파여 구멍이 된 모습">
+<rect x="10" y="10" width="340" height="130" fill="#d9d2c4" stroke="#8a8372"/>
+<rect x="10" y="10" width="14" height="130" fill="#8a8372"/>
+<path d="M24 45 Q95 40 100 75 Q95 110 24 105 Z" fill="#f7f6f3" stroke="#8a8372"/>
+<text x="120" y="35" font-size="12" fill="#333">진한 줄: 단단한 껍질(바깥벽)</text>
+<text x="120" y="80" font-size="12" fill="#333">안쪽이 파여 생긴 구멍</text>
+<text x="120" y="120" font-size="12" fill="#333">무른 속은 소금 풍화로 부스러짐</text>
+</svg>
+<p class="note">위 그림은 이해를 돕는 단순한 모식도이며 실제 비율이 아닙니다.</p>
+</section>
 
-    <section>
-      <h2>04. Misconceptions (오해와 진실)</h2>
-      <div class="qa-item">
-        <div class="qa-q">Q. 파도가 직접 깎아서 만든 것인가요?</div>
-        <div class="qa-a">A. 아닙니다. 파도의 직접적인 침식보다는 '소금 결정의 성장'이라는 화학적/물리적 풍화가 주원인입니다.</div>
-      </div>
-      <div class="qa-item">
-        <div class="qa-q">Q. 화산이 폭발할 때 생긴 기포인가요?</div>
-        <div class="qa-a">A. 아닙니다. 기포(Vesicle)는 암석이 굳을 때 생기지만, 타포니는 굳은 후 '나중에' 깎여 나간 흔적입니다.</div>
-      </div>
-    </section>
+<section id="s06">
+<h2>소금 말고도 물, 온도, 생물이 함께 작용한다</h2>
+<p>타포니의 원인은 하나로 정리되지 않습니다. 소금 외에 다음이 함께 거론됩니다.</p>
+<ul>
+<li>수분: 구미 천생산 연구에서는 타포니가 있는 곳의 바위 표면 함수율이 주변보다 높았습니다. 물이 모이는 곳에서 풍화가 빨리 진행된다는 뜻입니다.</li>
+<li>바람과 물의 방향: 경주 골굴사 연구는 타포니 입구 방향이 비탈면 방향과 비슷하고, 이것이 바람과 물 공급과 관련 있을 것으로 봅니다.</li>
+<li>온도 변화: 건조한 곳에서는 낮밤의 가열과 냉각이 광물과 접착 물질을 다르게 늘였다 줄여 미세한 금을 만듭니다.</li>
+<li>바위 자체: 역암에서는 자갈이 떨어진 자리, 지층 면이나 금을 따라 구멍이 시작된다고 봅니다.</li>
+<li>생물: 지의류(이끼 비슷한 생물)가 바위를 화학적으로 풍화시키는 것도 후보 중 하나입니다.</li>
+</ul>
+<p>학계에서도 어느 요인이 더 큰지는 장소마다 다르고, 정리된 합의가 없다는 점을 알아 두면 좋습니다.</p>
+</section>
 
-    <section>
-      <h2>05. Summary (세 줄 요약)</h2>
-      <div class="summary">
-        1. 산방산 절벽의 구멍은 소금 결정이 암석을 밀어내어 만든 **Tafoni** 지형입니다.<br>
-        2. 이는 바다와 바람, 그리고 시간이 함께 협력하여 만든 자연의 조각품입니다.<br>
-        3. '산방(山房)'이라는 이름처럼, 자연이 만든 빈 공간의 미학을 감상해 보세요.
-      </div>
-    </section>
+<section id="s07">
+<h2>크기와 모양에 따라 이름이 나뉘지만 경계는 모호하다</h2>
+<table>
+<tr><th>이름</th><th>특징</th></tr>
+<tr><td>Honeycomb weathering(벌집 풍화)</td><td>2cm 안팎보다 작은 구멍이 촘촘하게 모인 형태. 알베올리(alveoli)라고도 합니다.</td></tr>
+<tr><td>Tafoni(타포니)</td><td>더 크고 깊은 동굴 모양 구멍. 옆벽형, 바닥형, 겹친 형, 흔적형 같은 하위 분류가 있습니다.</td></tr>
+<tr><td>해식동굴</td><td>파도가 직접 깎아 만든 동굴. 파도의 힘이 아니라 풍화로 생기는 타포니와 구분합니다.</td></tr>
+<tr><td>기포(vesicle)</td><td>용암이 식을 때 가스가 빠져 생긴 구멍. 바위가 굳을 때 생긴 것이라 나중에 파이는 타포니와 다릅니다.</td></tr>
+</table>
+<p class="note">벌집 풍화와 타포니의 크기 경계는 학계에도 공식 합의가 없습니다.</p>
+</section>
 
-    <footer>
-      &copy; SkyView Drone Cinematography | Geological Guide
-    </footer>
-  </div>
+<section id="s08">
+<h2>현장에서는 위치, 모양, 바닥의 가루를 본다</h2>
+<ul>
+<li>구멍이 바다 쪽이나 바람받이 쪽 바위벽에 모여 있나요?</li>
+<li>구멍 안쪽이 매끄럽고 둥근가요? 바깥 가장자리는 단단하게 두꺼운 껍질처럼 남아 있나요?</li>
+<li>구멍 아래에 모래알 같은 부스러기가 쌓여 있거나 하얀 소금기 가루가 보이나요?</li>
+<li>비 온 뒤에 어느 구멍이 오래 젖어 있나요?</li>
+<li>구멍이 지층 줄무늬나 금을 따라 줄지어 있나요?</li>
+</ul>
+<p>관찰한 뒤에 위 질문에 몇 개나 "예"가 나오는지 세어 보면, 파도가 판 동굴인지 풍화 구멍인지 가려내는 데 도움이 됩니다.</p>
+</section>
 
-  <script>
-    const content = {
-      before: `
-        <ul style="margin:0; padding-left:20px;">
-          <li>절벽에 구멍이 <b>특정 높이</b>에 몰려 있는지 살펴보세요.</li>
-          <li>구멍 주변에 <b>하얀 가루나 흔적</b>이 있는지 확인해 보세요.</li>
-          <li>구멍의 모양이 날카로운지, 부드러운지 관찰해 보세요.</li>
-        </ul>
-      `,
-      after: `
-        <ul style="margin:0; padding-left:20px;">
-          <li>이제 구멍이 '파인 것'이 아니라 <b>'자라난 것'</b>으로 느껴지시나요?</li>
-          <li><b>염풍화의 4단계</b>(침투-농축-결정-확장)를 영상의 모습과 매칭해 보세요.</li>
-          <li>산방산의 거대한 벽이 하나의 <b>살아있는 역사책</b>처럼 보이시나요?</li>
-        </ul>
-      `
-    };
+<section id="s09">
+<h2>파도나 화산 기포가 만든다는 생각은 흔한 오해이다</h2>
+<table>
+<tr><th>흔한 말</th><th>사실</th></tr>
+<tr><td>파도가 직접 깎아서 만든다</td><td>일부 설명은 파도 침식도 요인으로 꼽지만, 가장 널리 받아들여지는 원인은 소금 결정 성장 같은 풍화입니다. 바닷가에서는 파도와 바닷바람이 소금과 물을 공급합니다.</td></tr>
+<tr><td>화산이 폭발할 때 생긴 기포 자국이다</td><td>기포는 바위가 굳을 때 생기고, 타포니는 굳은 뒤 오랜 시간에 걸쳐 파인 흔적입니다.</td></tr>
+<tr><td>바닷가에서만 생긴다</td><td>내륙의 역암 산지, 사막에서도 생깁니다. 소금이 많은 곳에서 더 흔할 뿐입니다.</td></tr>
+<tr><td>한 번에 단단한 바위가 사라진다</td><td>수천~수만 년의 느린 과정으로 알려져 있으며, 속도는 장소마다 크게 다릅니다. [추정]</td></tr>
+</table>
+</section>
 
-    function toggleCheck(type) {
-      const box = document.getElementById('check-content');
-      const btnBefore = document.getElementById('btnBefore');
-      const btnAfter = document.getElementById('btnAfter');
+<section id="s10">
+<h2>제주에서는 해안 절벽과 응회암 지형에서 만난다</h2>
+<p>이 사이트에서 타포니를 함께 소개하는 제주 장소입니다. 각 페이지에서 장소별 암석과 영상을 볼 수 있습니다.</p>
+<ul>
+<li><a href="sanbangsan.html">산방산</a></li>
+<li><a href="baksu-gijeong.html">박수기정</a></li>
+<li><a href="gaetkkak-jusangjeollidae.html">갯깍주상절리대</a></li>
+<li><a href="yongmeori-haean.html">용머리해안</a></li>
+<li><a href="chagwido.html">차귀도</a></li>
+</ul>
+</section>
 
-      box.style.display = 'block';
-      box.innerHTML = content[type];
-      
-      if(type === 'before') {
-        btnBefore.classList.add('active');
-        btnAfter.classList.remove('active');
-      } else {
-        btnAfter.classList.add('active');
-        btnBefore.classList.remove('active');
-      }
-      
-      box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-    }
-  </script>
+<section id="s11">
+<h2>타포니는 소금과 시간이 바위를 속부터 파낸 구멍이다</h2>
+<ol>
+<li>알갱이 바위에 생기는 구멍 지형이고, 크기는 1cm 미만부터 1m 이상까지 있습니다.</li>
+<li>핵심은 소금 결정의 성장(염풍화)과 단단한 껍질 아래 속이 무른 현상(껍질경화)입니다.</li>
+<li>수분, 온도, 바람 방향, 바위 성질이 함께 작용하고, 장소마다 중요한 요인이 다릅니다.</li>
+</ol>
+<footer>
+<p>참고: Wikipedia 「Tafoni」「Honeycomb weathering」 · 미국 국립공원관리청 City of Rocks 안내 · Brandmeier 외 「Tafoni」(2011) · 한국지구과학회지 「구미 천생산 타포니」(2015) · 「경주 골굴사 타포니」 · 「강릉 심곡 해안 타포니」(2018) · 한국지역지리학회지 「독도 동도 타포니」(2007) · 한국민족문화대백과사전 「풍화」</p>
+<p>© Tony's SkyView</p>
+</footer>
+</section>
+</main>
 </body>
 </html>
